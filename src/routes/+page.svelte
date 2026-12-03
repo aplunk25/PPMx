@@ -31,6 +31,8 @@
   let errorMessage = '';
   let showRegios = true;
   let showSegmentation = true;
+  let showNetwork = false;
+  let minCentrality = 0;
   let itemsLoading = false;
   let hasSearched = false;
 
@@ -223,28 +225,65 @@
     </section>
 
     <section class="flex min-h-0 flex-col p-5 lg:col-span-3">
-      <SlideToggle name="show-regios" bind:checked={showRegios} active="bg-secondary-500" size="sm">
-        Show Regios
-      </SlideToggle>
+      <div class="flex flex-wrap items-center gap-4">
+        <SlideToggle name="show-regios" bind:checked={showRegios} active="bg-secondary-500" size="sm">
+          Show Regios
+        </SlideToggle>
 
-      <SlideToggle
-        name="show-segmentation"
-        bind:checked={showSegmentation}
-        active="bg-secondary-500"
-        size="sm"
-      >
-        Show Segmented Rooms
-      </SlideToggle>
+        <SlideToggle
+          name="show-segmentation"
+          bind:checked={showSegmentation}
+          active="bg-secondary-500"
+          size="sm"
+        >
+          Show Segmented Rooms
+        </SlideToggle>
+
+        <SlideToggle
+          name="show-network"
+          bind:checked={showNetwork}
+          active="bg-secondary-500"
+          size="sm"
+        >
+          Show Network Graph
+        </SlideToggle>
+
+        {#if showNetwork}
+          <label class="flex items-center gap-2 text-xs">
+            <span>Min Centrality: {minCentrality.toFixed(2)}</span>
+            <input
+              type="range"
+              min="0"
+              max="0.8"
+              step="0.05"
+              bind:value={minCentrality}
+            />
+          </label>
+        {/if}
+      </div>
+
+      {#if showNetwork}
+        <div class="mt-2 flex flex-wrap items-center gap-4 text-xs opacity-80">
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full bg-blue-500"></span> Low (0.0)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full bg-emerald-400"></span> Med (0.25)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full bg-amber-400"></span> High (0.5)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full bg-red-500"></span> Hub (0.85+)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full border-2 border-yellow-400 bg-transparent"></span> Street Entrance
+          </span>
+        </div>
+      {/if}
 
       <div class="mt-4 min-h-80 flex-1">
-        <Map
-          {geojson}
-          center={[14.4884, 40.75103]}
-          zoom={14.5}
-          {showRegios}
-          {showSegmentation}
-          {resultMarkers}
-        />
+        <p class="text-yellow-400 font-bold">MAP TEST</p>
       </div>
 
       {#if resultMarkers.length}

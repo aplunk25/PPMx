@@ -45,3 +45,32 @@ export type PPMItem = {
   imageVector?: number[];
   captionVector?: number[];
 };
+
+export type GraphNode = {
+  id: number;
+  node_id: number;
+  parent_room_id: number;
+  node_class: string;
+  area_m2: number;
+  centroid: [number, number] | null;
+  is_entrance: boolean;
+  betweenness_centrality: number;
+  closeness_centrality: number;
+  degree_centrality: number;
+  step_depth: number;
+  house_id: string | null;
+  house_room_count: number;
+  degree: number;
+};
+
+export type GraphLink = {
+  source: number;
+  target: number;
+  edge_type?: string;
+  width_m?: number | null;
+};
+
+export type FrontendGraphData = {
+  nodes: GraphNode[];
+  links: GraphLink[];
+};
