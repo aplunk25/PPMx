@@ -22,3 +22,19 @@ vite.config.ts.timestamp-*
 
 # QGIS raster pyramids (regenerable)
 *.tif.ovr
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache and generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.log

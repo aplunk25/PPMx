@@ -5,47 +5,66 @@
 
   type SearchItem = {
     id: string;
+    image_id: string;
     imageURL: string;
     caption_en: string;
     volume: number;
     page: number;
     rank: number;
-    image_similarity: number;
-    caption_similarity: number;
-    included_by: string;
+    entity_type: 'image' | 'caption';
+    hybrid_score: number;
+    image_clip_similarity: number | null;
+    caption_clip_similarity: number | null;
+    image_clip_rank: number | null;
+    caption_clip_rank: number | null;
+    bm25_score: number;
+    bm25_rank: number | null;
+    exact_phrase: boolean;
     location: { name: string; scope: string; lat: number; lon: number } | null;
   };
 
   let items: SearchItem[] = [];
   let enlargedItem: SearchItem | null = null;
   let query = '';
-  let imageMinimumSimilarity = 0.24;
-  let captionMinimumSimilarity = 0.76;
-  let limitResults = false;
+  let limitResults = true;
   let resultLimit = 10;
   let errorMessage = '';
   let showRegios = true;
   let showSegmentation = true;
   let itemsLoading = false;
   let hasSearched = false;
-  const geojson: PPMGeoJSONFeatureCollection = { type: 'FeatureCollection', features: [] };
 
-  const itemLabel = (item: SearchItem) =>
-    `Volume ${item.volume}, Page ${item.page} (Image ${item.id.split('_')[5]})`;
+  const geojson: PPMGeoJSONFeatureCollection = {
+    type: 'FeatureCollection',
+    features: []
+  };
 
-  // One marker per location; results from the same room share it
+  const itemLabel = (item: SearchItem) => {
+    const match = item.image_id.match(/Volume_(\d+)_Page_(\d+)_image_(\d+)/);
+
+    return match
+      ? `Volume ${match[1]}, Page ${Number(match[2])} (Image ${match[3]})`
+      : item.image_id;
+  };
+
+  // Only image entities create map markers.
+  // Caption entities refer to the same underlying images.
   $: resultMarkers = Object.values(
     items.reduce<Record<string, ResultMarker>>((markers, item) => {
-      if (!item.location) return markers;
+      if (item.entity_type !== 'image' || !item.location) return markers;
+
       const { name, lat, lon } = item.location;
+
       markers[name] ??= { name, lngLat: [lon, lat], items: [] };
       markers[name].items.push({ id: item.id, label: itemLabel(item) });
+
       return markers;
     }, {})
   );
 
   const search = async () => {
     if (!query.trim()) return;
+
     itemsLoading = true;
     errorMessage = '';
     hasSearched = true;
@@ -56,17 +75,19 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           query,
-          imageMinimumSimilarity,
-          captionMinimumSimilarity,
           resultLimit: limitResults ? resultLimit : null
         })
       });
+
       const data = await response.json();
+
       if (!response.ok) throw new Error(data.error || 'Search failed.');
+
       items = data.items;
     } catch (error) {
       console.error(error);
-      errorMessage = error instanceof Error ? error.message : 'Search failed. Please try again.';
+      errorMessage =
+        error instanceof Error ? error.message : 'Search failed. Please try again.';
       items = [];
     } finally {
       itemsLoading = false;
@@ -82,9 +103,10 @@
   <div class="grid grid-cols-1 gap-6 lg:h-[calc(100vh-8rem)] lg:grid-cols-5 lg:grid-rows-1">
     <section class="flex min-h-0 flex-col overflow-y-auto border-r border-primary-500 p-5 lg:col-span-2">
       <h1 class="mb-4 text-2xl font-bold">Search the sample collection</h1>
+
       <p class="mb-5 text-sm opacity-80">
-        Search linked Pompeii image and caption pairs with OpenCLIP. A pair appears when its image
-        or caption meets its similarity threshold.
+        Search Pompeii images and captions using Hybrid V3, combining OpenCLIP semantic rankings
+        with BM25 lexical matching and reciprocal rank fusion.
       </p>
 
       <label class="mb-2 block">
@@ -97,34 +119,12 @@
           on:keydown={(event) => event.key === 'Enter' && search()}
         />
       </label>
-      <div class="mb-4 grid grid-cols-2 gap-4">
-        <label class="block text-sm">
-          <span>Image minimum similarity: {imageMinimumSimilarity.toFixed(2)}</span>
-          <input
-            class="mt-2 block w-full"
-            type="range"
-            min="0"
-            max="1"
-            step="0.01"
-            bind:value={imageMinimumSimilarity}
-          />
-        </label>
-        <label class="block text-sm">
-          <span>Caption minimum similarity: {captionMinimumSimilarity.toFixed(2)}</span>
-          <input
-            class="mt-2 block w-full"
-            type="range"
-            min="0"
-            max="1"
-            step="0.01"
-            bind:value={captionMinimumSimilarity}
-          />
-        </label>
-      </div>
+
       <label class="mb-4 flex items-center gap-2 text-sm">
         <input type="checkbox" bind:checked={limitResults} />
         <span>Limit the number of results</span>
       </label>
+
       {#if limitResults}
         <label class="mb-4 block text-sm">
           <span>Maximum results: {resultLimit}</span>
@@ -138,6 +138,7 @@
           />
         </label>
       {/if}
+
       <button
         type="button"
         class="variant-filled-secondary btn mb-5 w-full text-white"
@@ -150,10 +151,12 @@
       {#if errorMessage}
         <p class="mb-4 text-red-500">{errorMessage}</p>
       {/if}
+
       <div class="space-y-5">
         {#if !itemsLoading && hasSearched && !errorMessage && items.length === 0}
-          <p>No image or caption pairs met those thresholds.</p>
+          <p>No results found.</p>
         {/if}
+
         {#each items as item}
           <article id={`result-${item.id}`} class="card variant-ghost-tertiary mx-auto w-[95%] p-4">
             <header class="flex justify-center">
@@ -163,25 +166,56 @@
                 aria-label={`Enlarge ${itemLabel(item)}`}
                 on:click={() => (enlargedItem = item)}
               >
-                <img class="max-h-72 max-w-full object-contain" src={item.imageURL} alt={item.id} />
+                <img
+                  class="max-h-72 max-w-full object-contain"
+                  src={item.imageURL}
+                  alt={item.image_id}
+                />
               </button>
             </header>
+
             <div class="space-y-3 p-3">
               <h2 class="font-bold">
                 {itemLabel(item)}
               </h2>
+
+              <p class="text-sm font-semibold">
+                {item.entity_type === 'image' ? 'Image result' : 'Caption result'}
+              </p>
+
               {#if item.location}
                 <p class="text-sm opacity-80">
-                  {item.location.name} · {item.location.lat.toFixed(6)}, {item.location.lon.toFixed(
-                    6
-                  )}
+                  {item.location.name} · {item.location.lat.toFixed(6)}, {item.location.lon.toFixed(6)}
                 </p>
               {/if}
+
               <p>{item.caption_en}</p>
-              <p class="text-sm opacity-80">
-                Image similarity {item.image_similarity.toFixed(3)} · Caption similarity
-                {item.caption_similarity.toFixed(3)} · Matched by {item.included_by}
-              </p>
+
+              <div class="space-y-1 text-sm opacity-80">
+                <p>Hybrid score: {item.hybrid_score.toFixed(5)}</p>
+
+                {#if item.image_clip_similarity !== null}
+                  <p>
+                    Image CLIP similarity: {item.image_clip_similarity.toFixed(3)}
+                    · Rank: {item.image_clip_rank}
+                  </p>
+                {/if}
+
+                {#if item.caption_clip_similarity !== null}
+                  <p>
+                    Caption CLIP similarity: {item.caption_clip_similarity.toFixed(3)}
+                    · Rank: {item.caption_clip_rank}
+                  </p>
+                {/if}
+
+                {#if item.bm25_rank !== null}
+                  <p>BM25 lexical rank: {item.bm25_rank}</p>
+                {/if}
+
+                {#if item.exact_phrase}
+                  <p class="font-semibold text-success-500">Exact phrase match</p>
+                {/if}
+              </div>
             </div>
           </article>
         {/each}
@@ -192,6 +226,7 @@
       <SlideToggle name="show-regios" bind:checked={showRegios} active="bg-secondary-500" size="sm">
         Show Regios
       </SlideToggle>
+
       <SlideToggle
         name="show-segmentation"
         bind:checked={showSegmentation}
@@ -200,6 +235,7 @@
       >
         Show Segmented Rooms
       </SlideToggle>
+
       <div class="mt-4 min-h-80 flex-1">
         <Map
           {geojson}
@@ -210,9 +246,11 @@
           {resultMarkers}
         />
       </div>
+
       {#if resultMarkers.length}
         <p class="mt-3 text-sm opacity-75">
-          {items.length} results at {resultMarkers.length} locations. Click a marker to see its images.
+          {items.length} ranked results across {resultMarkers.length} mapped locations.
+          Click a marker to see its images.
         </p>
       {/if}
     </section>
@@ -227,6 +265,7 @@
       aria-label="Close enlarged image"
       on:click={() => (enlargedItem = null)}
     ></button>
+
     <section
       role="dialog"
       aria-modal="true"
@@ -240,11 +279,13 @@
       >
         Close
       </button>
+
       <img
         class="max-h-[85vh] max-w-[94vw] object-contain"
         src={enlargedItem.imageURL}
         alt={itemLabel(enlargedItem)}
       />
+
       <p class="mt-3 text-center text-white">{itemLabel(enlargedItem)}</p>
     </section>
   </div>

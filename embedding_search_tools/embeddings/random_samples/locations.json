@@ -1,0 +1,2102 @@
+{
+  "Volume_05_Page_0406_image_2": {
+    "name": "Regio 6, Insula 14",
+    "scope": "insula",
+    "lat": 40.7517314,
+    "lon": 14.4854511
+  },
+  "Volume_03_Page_1000_image_1": {
+    "name": "Regio 5, Insula 4, Property a, Room 6",
+    "scope": "room",
+    "lat": 40.7528058,
+    "lon": 14.4878821
+  },
+  "Volume_07_Page_1077_image_1": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_07_Page_0562_image_2": {
+    "name": "Regio 7, Insula 12, Property 22, Room l",
+    "scope": "room",
+    "lat": 40.7502452,
+    "lon": 14.4864774
+  },
+  "Volume_07_Page_0175_image_2": {
+    "name": "Regio 7, Insula 6, Property 3, Room 19",
+    "scope": "room",
+    "lat": 40.7499621,
+    "lon": 14.4834233
+  },
+  "Volume_05_Page_0957_image_1": {
+    "name": "Regio 6, Insula 16, Property 31, Room g",
+    "scope": "room",
+    "lat": 40.7525469,
+    "lon": 14.4847949
+  },
+  "Volume_05_Page_0231_image_2": {
+    "name": "Regio 6, Insula 13, Property 19, Room r",
+    "scope": "room",
+    "lat": 40.7515475,
+    "lon": 14.4848961
+  },
+  "Volume_04_Page_1022_image_2": {
+    "name": "Regio 6, Insula 10, Property 1, Room d",
+    "scope": "room",
+    "lat": 40.7514624,
+    "lon": 14.4838621
+  },
+  "Volume_10_Page_0216_image_2": {
+    "name": "Regio 9, Insula 13, Property 1, Room cc",
+    "scope": "room",
+    "lat": 40.7512461,
+    "lon": 14.490113
+  },
+  "Volume_04_Page_0019_image_1": {
+    "name": "Regio 6, Insula 1, Property 7, Room 23",
+    "scope": "room",
+    "lat": 40.7517484,
+    "lon": 14.481818
+  },
+  "Volume_03_Page_1087_image_2": {
+    "name": "Regio 5, Insula 5, Property 3, Room n",
+    "scope": "room",
+    "lat": 40.7530034,
+    "lon": 14.4885036
+  },
+  "Volume_05_Page_0056_image_3": {
+    "name": "Regio 6, Insula 11",
+    "scope": "insula",
+    "lat": 40.7522935,
+    "lon": 14.4839305
+  },
+  "Volume_07_Page_0074_image_2": {
+    "name": "Regio 7, Insula 4, Property 57, Room h",
+    "scope": "room",
+    "lat": 40.7508813,
+    "lon": 14.4848295
+  },
+  "Volume_07_Page_0355_image_1": {
+    "name": "Regio 7, Insula 9, Property 33, Room 2",
+    "scope": "room",
+    "lat": 40.7501893,
+    "lon": 14.4854969
+  },
+  "Volume_03_Page_0436_image_1": {
+    "name": "Regio 3, Insula 4",
+    "scope": "insula",
+    "lat": 40.7518306,
+    "lon": 14.4918075
+  },
+  "Volume_03_Page_1028_image_3": {
+    "name": "Regio 5, Insula 4, Property a, Room 12",
+    "scope": "room",
+    "lat": 40.7528282,
+    "lon": 14.4879651
+  },
+  "Volume_06_Page_0779_image_1": {
+    "name": "Regio 7, Insula 2",
+    "scope": "insula",
+    "lat": 40.7507696,
+    "lon": 14.4862369
+  },
+  "Volume_10_Page_0158_image_1": {
+    "name": "Regio 9, Insula 10, Property 2, Room 2",
+    "scope": "room",
+    "lat": 40.7526108,
+    "lon": 14.4887192
+  },
+  "Volume_07_Page_0114_image_1": {
+    "name": "Regio 7, Insula 4, Property 59, Room m",
+    "scope": "room",
+    "lat": 40.7507354,
+    "lon": 14.4848621
+  },
+  "Volume_02_Page_0235_image_1": {
+    "name": "Regio 1, Insula 10, Property 1, Room 3",
+    "scope": "room",
+    "lat": 40.7499246,
+    "lon": 14.4899435
+  },
+  "Volume_08_Page_0012_image_2": {
+    "name": "Regio 8, Insula 1, Property 1, Room 2",
+    "scope": "room",
+    "lat": 40.748695,
+    "lon": 14.4844512
+  },
+  "Volume_01_Page_0144_image_1": {
+    "name": "Regio 1, Insula 4, Property 5, Room 43",
+    "scope": "room",
+    "lat": 40.7498206,
+    "lon": 14.4886799
+  },
+  "Volume_06_Page_0319_image_1": {
+    "name": "Regio 7, Insula 1, Property 25, Room 24",
+    "scope": "room",
+    "lat": 40.7504608,
+    "lon": 14.4872661
+  },
+  "Volume_10_Page_0230_image_2": {
+    "name": "Regio 9, Insula 13, Property 1, Room cc",
+    "scope": "room",
+    "lat": 40.7512461,
+    "lon": 14.490113
+  },
+  "Volume_01_Page_0693_image_1": {
+    "name": "Regio 1, Insula 7",
+    "scope": "insula",
+    "lat": 40.7502885,
+    "lon": 14.4899336
+  },
+  "Volume_08_Page_0007_image_1": {
+    "name": "Regio 8, Insula 1, Property 1",
+    "scope": "property",
+    "lat": 40.748698,
+    "lon": 14.4844735
+  },
+  "Volume_06_Page_0246_image_1": {
+    "name": "Regio 7, Insula 1, Property 25, Room 8",
+    "scope": "room",
+    "lat": 40.7502727,
+    "lon": 14.4871823
+  },
+  "Volume_07_Page_0005_image_3": {
+    "name": "Regio 7, Insula 4",
+    "scope": "insula",
+    "lat": 40.7506487,
+    "lon": 14.4850286
+  },
+  "Volume_01_Page_0626_image_1": {
+    "name": "Regio 1, Insula 7",
+    "scope": "insula",
+    "lat": 40.7502885,
+    "lon": 14.4899336
+  },
+  "Volume_05_Page_0227_image_2": {
+    "name": "Regio 6, Insula 13, Property 19, Room i",
+    "scope": "room",
+    "lat": 40.751606,
+    "lon": 14.4847506
+  },
+  "Volume_05_Page_0034_image_2": {
+    "name": "Regio 6, Insula 11",
+    "scope": "insula",
+    "lat": 40.7522935,
+    "lon": 14.4839305
+  },
+  "Volume_09_Page_0496_image_3": {
+    "name": "Regio 9, Insula 5, Property 9, Room g",
+    "scope": "room",
+    "lat": 40.7519917,
+    "lon": 14.4874375
+  },
+  "Volume_05_Page_0123_image_1": {
+    "name": "Regio 6, Insula 12, Property 2, Room 37",
+    "scope": "room",
+    "lat": 40.7513389,
+    "lon": 14.4844447
+  },
+  "Volume_09_Page_0094_image_3": {
+    "name": "Regio 9, Insula 2",
+    "scope": "insula",
+    "lat": 40.7507368,
+    "lon": 14.4876795
+  },
+  "Volume_01_Page_0759_image_1": {
+    "name": "Regio 1, Insula 7, Property 19, Room b",
+    "scope": "room",
+    "lat": 40.7501683,
+    "lon": 14.4900056
+  },
+  "Volume_07_Page_0914_image_2": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_04_Page_0222_image_1": {
+    "name": "Regio 6, Insula 2, Property 17, Room 3",
+    "scope": "room",
+    "lat": 40.7518681,
+    "lon": 14.4819714
+  },
+  "Volume_02_Page_0465_image_1": {
+    "name": "Regio 1, Insula 10",
+    "scope": "insula",
+    "lat": 40.7496637,
+    "lon": 14.4898829
+  },
+  "Volume_05_Page_0673_image_2": {
+    "name": "Regio 6, Insula 15",
+    "scope": "insula",
+    "lat": 40.7524818,
+    "lon": 14.484306
+  },
+  "Volume_09_Page_0475_image_1": {
+    "name": "Regio 9, Insula 5, Property 6, Room k",
+    "scope": "room",
+    "lat": 40.751894,
+    "lon": 14.4872959
+  },
+  "Volume_04_Page_0884_image_2": {
+    "name": "Regio 6, Insula 9, Property 6, Room 37",
+    "scope": "room",
+    "lat": 40.7518027,
+    "lon": 14.4836632
+  },
+  "Volume_08_Page_0294_image_1": {
+    "name": "Regio 8, Insula 2, Property 36, Room b",
+    "scope": "room",
+    "lat": 40.7483845,
+    "lon": 14.4871353
+  },
+  "Volume_09_Page_0149_image_1": {
+    "name": "Regio 9, Insula 3, Property 5",
+    "scope": "property",
+    "lat": 40.7511334,
+    "lon": 14.4870495
+  },
+  "Volume_06_Page_0653_image_2": {
+    "name": "Regio 7, Insula 2, Property 20, Room v",
+    "scope": "room",
+    "lat": 40.7505506,
+    "lon": 14.4860983
+  },
+  "Volume_04_Page_0722_image_1": {
+    "name": "Regio 6, Insula 9, Property 2, Room 24",
+    "scope": "room",
+    "lat": 40.7523871,
+    "lon": 14.4835162
+  },
+  "Volume_04_Page_0262_image_1": {
+    "name": "Regio 6, Insula 2, Property 22, Room 16",
+    "scope": "room",
+    "lat": 40.7518464,
+    "lon": 14.4821907
+  },
+  "Volume_07_Page_0262_image_2": {
+    "name": "Regio 7, Insula 7, Property 10, Room f",
+    "scope": "room",
+    "lat": 40.7488296,
+    "lon": 14.4839176
+  },
+  "Volume_08_Page_0219_image_3": {
+    "name": "Regio 8, Insula 2",
+    "scope": "insula",
+    "lat": 40.7482727,
+    "lon": 14.4851172
+  },
+  "Volume_04_Page_0904_image_2": {
+    "name": "Regio 6, Insula 9, Property 6",
+    "scope": "property",
+    "lat": 40.7517975,
+    "lon": 14.4837702
+  },
+  "Volume_07_Page_0357_image_1": {
+    "name": "Regio 7, Insula 9, Property 33, Room 2",
+    "scope": "room",
+    "lat": 40.7501893,
+    "lon": 14.4854969
+  },
+  "Volume_05_Page_0205_image_2": {
+    "name": "Regio 6, Insula 13, Property 19, Room b",
+    "scope": "room",
+    "lat": 40.7515574,
+    "lon": 14.4847867
+  },
+  "Volume_09_Page_0500_image_1": {
+    "name": "Regio 9, Insula 5, Property 9, Room i",
+    "scope": "room",
+    "lat": 40.7518821,
+    "lon": 14.4874219
+  },
+  "Volume_08_Page_0008_image_2": {
+    "name": "Regio 8, Insula 1, Property 1, Room 1",
+    "scope": "room",
+    "lat": 40.7488038,
+    "lon": 14.4847946
+  },
+  "Volume_02_Page_0328_image_1": {
+    "name": "Regio 1, Insula 10, Property 4, Room 15",
+    "scope": "room",
+    "lat": 40.749757,
+    "lon": 14.4900072
+  },
+  "Volume_09_Page_0219_image_2": {
+    "name": "Regio 9, Insula 3, Property 5, Room 7",
+    "scope": "room",
+    "lat": 40.7510845,
+    "lon": 14.4869446
+  },
+  "Volume_06_Page_0382_image_1": {
+    "name": "Regio 7, Insula 1, Property 40, Room 1",
+    "scope": "room",
+    "lat": 40.7505383,
+    "lon": 14.486654
+  },
+  "Volume_09_Page_0330_image_1": {
+    "name": "Regio 9, Insula 3, Property 15, Room c",
+    "scope": "room",
+    "lat": 40.7510633,
+    "lon": 14.487349
+  },
+  "Volume_09_Page_0029_image_1": {
+    "name": "Regio 9, Insula 2, Property 16, Room e",
+    "scope": "room",
+    "lat": 40.7507363,
+    "lon": 14.4881071
+  },
+  "Volume_06_Page_0984_image_1": {
+    "name": "Regio 7, Insula 4, Property 20, Room 3",
+    "scope": "room",
+    "lat": 40.7503908,
+    "lon": 14.4847897
+  },
+  "Volume_07_Page_0945_image_1": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_04_Page_0750_image_1": {
+    "name": "Regio 6, Insula 9, Property 2, Room 26",
+    "scope": "room",
+    "lat": 40.7524393,
+    "lon": 14.4834958
+  },
+  "Volume_01_Page_0374_image_1": {
+    "name": "Regio 1, Insula 6, Property 11, Room b",
+    "scope": "room",
+    "lat": 40.750146,
+    "lon": 14.4890004
+  },
+  "Volume_07_Page_0561_image_2": {
+    "name": "Regio 7, Insula 12, Property 22, Room h",
+    "scope": "room",
+    "lat": 40.7501762,
+    "lon": 14.4863245
+  },
+  "Volume_06_Page_0393_image_1": {
+    "name": "Regio 7, Insula 1, Property 40, Room 3a",
+    "scope": "room",
+    "lat": 40.7504329,
+    "lon": 14.4866644
+  },
+  "Volume_02_Page_0538_image_2": {
+    "name": "Regio 1, Insula 11, Property 6, Room 4",
+    "scope": "room",
+    "lat": 40.7511019,
+    "lon": 14.4910573
+  },
+  "Volume_09_Page_0488_image_2": {
+    "name": "Regio 9, Insula 5, Property 9, Room b",
+    "scope": "room",
+    "lat": 40.751935,
+    "lon": 14.4874186
+  },
+  "Volume_07_Page_0998_image_1": {
+    "name": "Regio 7, Insula 16, Property 22, Room 32",
+    "scope": "room",
+    "lat": 40.7497304,
+    "lon": 14.4832806
+  },
+  "Volume_07_Page_0097_image_1": {
+    "name": "Regio 7, Insula 4, Property 59, Room e",
+    "scope": "room",
+    "lat": 40.750782,
+    "lon": 14.4847666
+  },
+  "Volume_08_Page_0848_image_1": {
+    "name": "Regio 8, Insula 7, Property 28, Room 9",
+    "scope": "room",
+    "lat": 40.7490896,
+    "lon": 14.4884807
+  },
+  "Volume_04_Page_0474_image_1": {
+    "name": "Regio 6, Insula 7, Property 23, Room 2",
+    "scope": "room",
+    "lat": 40.7523289,
+    "lon": 14.4829979
+  },
+  "Volume_07_Page_0284_image_1": {
+    "name": "Regio 7, Insula 7",
+    "scope": "insula",
+    "lat": 40.7492354,
+    "lon": 14.4841834
+  },
+  "Volume_04_Page_0025_image_2": {
+    "name": "Regio 6, Insula 1, Property 7, Room 37",
+    "scope": "room",
+    "lat": 40.7518253,
+    "lon": 14.4817157
+  },
+  "Volume_08_Page_0697_image_1": {
+    "name": "Regio 8, Insula 6, Property 5, Room 2",
+    "scope": "room",
+    "lat": 40.748791,
+    "lon": 14.4871102
+  },
+  "Volume_09_Page_0909_image_1": {
+    "name": "Regio 9, Insula 8, Property 3, Room 2",
+    "scope": "room",
+    "lat": 40.7522596,
+    "lon": 14.4879669
+  },
+  "Volume_07_Page_0959_image_1": {
+    "name": "Regio 7, Insula 16, Property 22, Room 11",
+    "scope": "room",
+    "lat": 40.7500113,
+    "lon": 14.4830834
+  },
+  "Volume_04_Page_0665_image_3": {
+    "name": "Regio 6, Insula 9, Property 2, Room 1",
+    "scope": "room",
+    "lat": 40.7521897,
+    "lon": 14.4833258
+  },
+  "Volume_06_Page_1024_image_1": {
+    "name": "Regio 7, Insula 4, Property 31, Room 17",
+    "scope": "room",
+    "lat": 40.7505861,
+    "lon": 14.4854612
+  },
+  "Volume_08_Page_0685_image_2": {
+    "name": "Regio 8, Insula 6, Property 1, Room t",
+    "scope": "room",
+    "lat": 40.7487385,
+    "lon": 14.4863474
+  },
+  "Volume_06_Page_1057_image_2": {
+    "name": "Regio 7, Insula 4, Property 31, Room 25",
+    "scope": "room",
+    "lat": 40.7507582,
+    "lon": 14.4851934
+  },
+  "Volume_03_Page_0296_image_1": {
+    "name": "Regio 2, Insula 4, Property 3, Room 93",
+    "scope": "room",
+    "lat": 40.7516945,
+    "lon": 14.4933523
+  },
+  "Volume_09_Page_0810_image_1": {
+    "name": "Regio 9, Insula 7, Property 16",
+    "scope": "property",
+    "lat": 40.7506367,
+    "lon": 14.4884234
+  },
+  "Volume_02_Page_0449_image_2": {
+    "name": "Regio 1, Insula 10, Property 10, Room 1",
+    "scope": "room",
+    "lat": 40.749413,
+    "lon": 14.4897867
+  },
+  "Volume_06_Page_0021_image_2": {
+    "name": "Regio 6, Insula 17, Property 41, Room 7",
+    "scope": "room",
+    "lat": 40.7502681,
+    "lon": 14.4828591
+  },
+  "Volume_07_Page_0917_image_2": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_05_Page_0959_image_1": {
+    "name": "Regio 6, Insula 16, Property 31, Room j",
+    "scope": "room",
+    "lat": 40.752499,
+    "lon": 14.4847299
+  },
+  "Volume_07_Page_0593_image_1": {
+    "name": "Regio 7, Insula 12",
+    "scope": "insula",
+    "lat": 40.7502647,
+    "lon": 14.4861537
+  },
+  "Volume_07_Page_0885_image_2": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_10_Page_0350_image_1": {
+    "name": "Regio 9, Insula 13, Property 1",
+    "scope": "property",
+    "lat": 40.7511688,
+    "lon": 14.4901801
+  },
+  "Volume_09_Page_0874_image_2": {
+    "name": "Regio 9, Insula 7",
+    "scope": "insula",
+    "lat": 40.7508755,
+    "lon": 14.488246
+  },
+  "Volume_09_Page_0156_image_1": {
+    "name": "Regio 9, Insula 3, Property 5, Room 2",
+    "scope": "room",
+    "lat": 40.7510473,
+    "lon": 14.4869917
+  },
+  "Volume_07_Page_0089_image_2": {
+    "name": "Regio 7, Insula 4, Property 57, Room t",
+    "scope": "room",
+    "lat": 40.7506422,
+    "lon": 14.4850633
+  },
+  "Volume_05_Page_0933_image_2": {
+    "name": "Regio 6, Insula 16, Property 28, Room d",
+    "scope": "room",
+    "lat": 40.7526738,
+    "lon": 14.4845166
+  },
+  "Volume_03_Page_0520_image_2": {
+    "name": "Regio 5, Insula 1, Property 7, Room b",
+    "scope": "room",
+    "lat": 40.751966,
+    "lon": 14.4862531
+  },
+  "Volume_03_Page_0187_image_1": {
+    "name": "Regio 2, Insula 4, Property 3",
+    "scope": "property",
+    "lat": 40.7518955,
+    "lon": 14.4935667
+  },
+  "Volume_04_Page_1099_image_1": {
+    "name": "Regio 6, Insula 10, Property 11, Room 24",
+    "scope": "room",
+    "lat": 40.750965,
+    "lon": 14.4841712
+  },
+  "Volume_04_Page_0286_image_1": {
+    "name": "Regio 6, Insula 3, Property 7, Room 14",
+    "scope": "room",
+    "lat": 40.7507848,
+    "lon": 14.4830479
+  },
+  "Volume_05_Page_0373_image_1": {
+    "name": "Regio 6, Insula 14, Property 37, Room b",
+    "scope": "room",
+    "lat": 40.7519146,
+    "lon": 14.4850374
+  },
+  "Volume_06_Page_0195_image_1": {
+    "name": "Regio 7, Insula 1, Property 8, Room 2",
+    "scope": "room",
+    "lat": 40.7499339,
+    "lon": 14.4878441
+  },
+  "Volume_06_Page_0324_image_1": {
+    "name": "Regio 7, Insula 1, Property 25, Room 31",
+    "scope": "room",
+    "lat": 40.7504167,
+    "lon": 14.4871797
+  },
+  "Volume_10_Page_0220_image_2": {
+    "name": "Regio 9, Insula 13, Property 1, Room cc",
+    "scope": "room",
+    "lat": 40.7512461,
+    "lon": 14.490113
+  },
+  "Volume_04_Page_0615_image_1": {
+    "name": "Regio 6, Insula 8, Property 22, Room 2",
+    "scope": "room",
+    "lat": 40.7511295,
+    "lon": 14.4836975
+  },
+  "Volume_09_Page_0581_image_2": {
+    "name": "Regio 9, Insula 5, Property 11, Room k",
+    "scope": "room",
+    "lat": 40.7519929,
+    "lon": 14.4874973
+  },
+  "Volume_09_Page_0526_image_1": {
+    "name": "Regio 9, Insula 5, Property 9, Room p",
+    "scope": "room",
+    "lat": 40.7518168,
+    "lon": 14.4874578
+  },
+  "Volume_02_Page_0682_image_1": {
+    "name": "Regio 1, Insula 11, Property 17, Room 6",
+    "scope": "room",
+    "lat": 40.7509077,
+    "lon": 14.4909095
+  },
+  "Volume_07_Page_0678_image_2": {
+    "name": "Regio 7, Insula 14, Property 5, Room 13",
+    "scope": "room",
+    "lat": 40.7497404,
+    "lon": 14.4865938
+  },
+  "Volume_01_Page_0239_image_4": {
+    "name": "Regio 1, Insula 6",
+    "scope": "insula",
+    "lat": 40.7501255,
+    "lon": 14.4893665
+  },
+  "Volume_05_Page_0467_image_1": {
+    "name": "Regio 6, Insula 14, Property 43, Room 20",
+    "scope": "room",
+    "lat": 40.7515473,
+    "lon": 14.485394
+  },
+  "Volume_07_Page_0943_image_2": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_01_Page_0692_image_1": {
+    "name": "Regio 1, Insula 7",
+    "scope": "insula",
+    "lat": 40.7502885,
+    "lon": 14.4899336
+  },
+  "Volume_05_Page_0411_image_2": {
+    "name": "Regio 6, Insula 14, Property 42, Room 1",
+    "scope": "room",
+    "lat": 40.7515296,
+    "lon": 14.485198
+  },
+  "Volume_08_Page_0299_image_1": {
+    "name": "Regio 8, Insula 2",
+    "scope": "insula",
+    "lat": 40.7482727,
+    "lon": 14.4851172
+  },
+  "Volume_10_Page_0472_image_3": {
+    "name": "Regio 9, Insula 14, Property 4, Room 23",
+    "scope": "room",
+    "lat": 40.752677,
+    "lon": 14.4890393
+  },
+  "Volume_06_Page_0298_image_1": {
+    "name": "Regio 7, Insula 1, Property 25, Room 11",
+    "scope": "room",
+    "lat": 40.7501702,
+    "lon": 14.4870751
+  },
+  "Volume_02_Page_0333_image_1": {
+    "name": "Regio 1, Insula 10, Property 4, Room 17",
+    "scope": "room",
+    "lat": 40.7497655,
+    "lon": 14.4900765
+  },
+  "Volume_01_Page_0068_image_4": {
+    "name": "Regio 1, Insula 3, Property 3, Room h",
+    "scope": "room",
+    "lat": 40.7492277,
+    "lon": 14.4891745
+  },
+  "Volume_07_Page_0898_image_1": {
+    "name": "Regio 7, Insula 16, Property 17, Room 8",
+    "scope": "room",
+    "lat": 40.7496693,
+    "lon": 14.4833381
+  },
+  "Volume_03_Page_0331_image_1": {
+    "name": "Regio 2, Insula 9, Property 5, Room 1",
+    "scope": "room",
+    "lat": 40.7507645,
+    "lon": 14.4926823
+  },
+  "Volume_01_Page_0520_image_1": {
+    "name": "Regio 1, Insula 7, Property 1, Room 8",
+    "scope": "room",
+    "lat": 40.7503551,
+    "lon": 14.4896509
+  },
+  "Volume_03_Page_0491_image_2": {
+    "name": "Regio 5, Insula 1, Property 7, Room 7",
+    "scope": "room",
+    "lat": 40.7518706,
+    "lon": 14.4864982
+  },
+  "Volume_05_Page_0303_image_3": {
+    "name": "Regio 6, Insula 14, Property 20, Room r",
+    "scope": "room",
+    "lat": 40.7516494,
+    "lon": 14.4855278
+  },
+  "Volume_08_Page_0391_image_1": {
+    "name": "Regio 8, Insula 3",
+    "scope": "insula",
+    "lat": 40.7487356,
+    "lon": 14.4858565
+  },
+  "Volume_06_Page_0781_image_1": {
+    "name": "Regio 7, Insula 2",
+    "scope": "insula",
+    "lat": 40.7507696,
+    "lon": 14.4862369
+  },
+  "Volume_09_Page_0392_image_3": {
+    "name": "Regio 9, Insula 5",
+    "scope": "insula",
+    "lat": 40.7518323,
+    "lon": 14.487421
+  },
+  "Volume_06_Page_0357_image_2": {
+    "name": "Regio 7, Insula 1, Property 27, Room 7",
+    "scope": "room",
+    "lat": 40.750466,
+    "lon": 14.4870601
+  },
+  "Volume_01_Page_0013_image_4": {
+    "name": "Regio 1, Insula 2, Property 6, Room h",
+    "scope": "room",
+    "lat": 40.7489525,
+    "lon": 14.4895605
+  },
+  "Volume_08_Page_0844_image_1": {
+    "name": "Regio 8, Insula 7, Property 28, Room 7",
+    "scope": "room",
+    "lat": 40.7490712,
+    "lon": 14.4883943
+  },
+  "Volume_03_Page_0075_image_1": {
+    "name": "Regio 2, Insula 2, Property 2, Room f",
+    "scope": "room",
+    "lat": 40.7515117,
+    "lon": 14.4923913
+  },
+  "Volume_03_Page_0904_image_2": {
+    "name": "Regio 5, Insula 3, Property 6, Room d",
+    "scope": "room",
+    "lat": 40.752434,
+    "lon": 14.4876567
+  },
+  "Volume_05_Page_0417_image_1": {
+    "name": "Regio 6, Insula 14, Property 42, Room 4",
+    "scope": "room",
+    "lat": 40.7515567,
+    "lon": 14.4853363
+  },
+  "Volume_09_Page_0175_image_1": {
+    "name": "Regio 9, Insula 3, Property 5",
+    "scope": "property",
+    "lat": 40.7511334,
+    "lon": 14.4870495
+  },
+  "Volume_08_Page_0560_image_1": {
+    "name": "Regio 8, Insula 5, Property 2, Room 16",
+    "scope": "room",
+    "lat": 40.7491468,
+    "lon": 14.4862988
+  },
+  "Volume_07_Page_0471_image_3": {
+    "name": "Regio 7, Insula 11, Property 11, Room v",
+    "scope": "room",
+    "lat": 40.749923,
+    "lon": 14.4867957
+  },
+  "Volume_04_Page_0513_image_1": {
+    "name": "Regio 6, Insula 7, Property 23, Room 25",
+    "scope": "room",
+    "lat": 40.7524308,
+    "lon": 14.4826312
+  },
+  "Volume_07_Page_0497_image_2": {
+    "name": "Regio 7, Insula 12, Property 14, Room a",
+    "scope": "room",
+    "lat": 40.7504495,
+    "lon": 14.4864622
+  },
+  "Volume_04_Page_0883_image_3": {
+    "name": "Regio 6, Insula 9, Property 6, Room 37",
+    "scope": "room",
+    "lat": 40.7518027,
+    "lon": 14.4836632
+  },
+  "Volume_04_Page_1000_image_1": {
+    "name": "Regio 6, Insula 9, Property 6, Room 61",
+    "scope": "room",
+    "lat": 40.7516266,
+    "lon": 14.4838506
+  },
+  "Volume_03_Page_0020_image_1": {
+    "name": "Regio 2, Insula 1",
+    "scope": "insula",
+    "lat": 40.7512897,
+    "lon": 14.492248
+  },
+  "Volume_04_Page_0715_image_4": {
+    "name": "Regio 6, Insula 9, Property 2, Room 16",
+    "scope": "room",
+    "lat": 40.7523488,
+    "lon": 14.4833493
+  },
+  "Volume_05_Page_0690_image_2": {
+    "name": "Regio 6, Insula 15, Property 9, Room f",
+    "scope": "room",
+    "lat": 40.7526919,
+    "lon": 14.4842128
+  },
+  "Volume_05_Page_0745_image_1": {
+    "name": "Regio 6, Insula 16, Property 7, Room f",
+    "scope": "room",
+    "lat": 40.7522173,
+    "lon": 14.4850043
+  },
+  "Volume_02_Page_0856_image_1": {
+    "name": "Regio 1, Insula 13, Property 1, Room 5",
+    "scope": "room",
+    "lat": 40.7513139,
+    "lon": 14.4915394
+  },
+  "Volume_06_Page_0420_image_2": {
+    "name": "Regio 7, Insula 1, Property 40, Room 12",
+    "scope": "room",
+    "lat": 40.7504109,
+    "lon": 14.4867044
+  },
+  "Volume_07_Page_0919_image_1": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_03_Page_0821_image_1": {
+    "name": "Regio 5, Insula 2, Property 4, Room u",
+    "scope": "room",
+    "lat": 40.7521934,
+    "lon": 14.4865674
+  },
+  "Volume_10_Page_0241_image_1": {
+    "name": "Regio 9, Insula 13, Property 1, Room a",
+    "scope": "room",
+    "lat": 40.7510426,
+    "lon": 14.490346
+  },
+  "Volume_06_Page_1043_image_2": {
+    "name": "Regio 7, Insula 4, Property 31, Room 23",
+    "scope": "room",
+    "lat": 40.7506824,
+    "lon": 14.4852266
+  },
+  "Volume_06_Page_0817_image_1": {
+    "name": "Regio 7, Insula 2, Property 51, Room d",
+    "scope": "room",
+    "lat": 40.75067,
+    "lon": 14.4866264
+  },
+  "Volume_08_Page_0636_image_2": {
+    "name": "Regio 8, Insula 5, Property 37, Room b",
+    "scope": "room",
+    "lat": 40.7489267,
+    "lon": 14.4870037
+  },
+  "Volume_09_Page_0866_image_2": {
+    "name": "Regio 9, Insula 7",
+    "scope": "insula",
+    "lat": 40.7508755,
+    "lon": 14.488246
+  },
+  "Volume_09_Page_0386_image_2": {
+    "name": "Regio 9, Insula 5",
+    "scope": "insula",
+    "lat": 40.7518323,
+    "lon": 14.487421
+  },
+  "Volume_01_Page_0925_image_2": {
+    "name": "Regio 1, Insula 9, Property 1, Room 6",
+    "scope": "room",
+    "lat": 40.7506872,
+    "lon": 14.4904299
+  },
+  "Volume_03_Page_0660_image_2": {
+    "name": "Regio 5, Insula 2, Property h, Room d",
+    "scope": "room",
+    "lat": 40.7525155,
+    "lon": 14.4862517
+  },
+  "Volume_02_Page_0286_image_2": {
+    "name": "Regio 1, Insula 10, Property 4, Room 7",
+    "scope": "room",
+    "lat": 40.7497732,
+    "lon": 14.4897136
+  },
+  "Volume_05_Page_0595_image_1": {
+    "name": "Regio 6, Insula 15, Property 5, Room i",
+    "scope": "room",
+    "lat": 40.7523562,
+    "lon": 14.4843526
+  },
+  "Volume_07_Page_0615_image_2": {
+    "name": "Regio 7, Insula 13, Property 1, Room 1",
+    "scope": "room",
+    "lat": 40.7493497,
+    "lon": 14.4861123
+  },
+  "Volume_07_Page_0205_image_3": {
+    "name": "Regio 7, Insula 6, Property 30, Room 45",
+    "scope": "room",
+    "lat": 40.7498273,
+    "lon": 14.4836082
+  },
+  "Volume_04_Page_0626_image_1": {
+    "name": "Regio 6, Insula 8, Property 23, Room 2",
+    "scope": "room",
+    "lat": 40.751232,
+    "lon": 14.4836333
+  },
+  "Volume_01_Page_0649_image_2": {
+    "name": "Regio 1, Insula 7",
+    "scope": "insula",
+    "lat": 40.7502885,
+    "lon": 14.4899336
+  },
+  "Volume_03_Page_0934_image_1": {
+    "name": "Regio 5, Insula 3, Property 10, Room h",
+    "scope": "room",
+    "lat": 40.7527502,
+    "lon": 14.487553
+  },
+  "Volume_07_Page_0302_image_1": {
+    "name": "Regio 7, Insula 7",
+    "scope": "insula",
+    "lat": 40.7492354,
+    "lon": 14.4841834
+  },
+  "Volume_07_Page_0109_image_1": {
+    "name": "Regio 7, Insula 4",
+    "scope": "insula",
+    "lat": 40.7506487,
+    "lon": 14.4850286
+  },
+  "Volume_01_Page_0156_image_4": {
+    "name": "Regio 1, Insula 4, Property 5, Room 23",
+    "scope": "room",
+    "lat": 40.7498858,
+    "lon": 14.4891078
+  },
+  "Volume_04_Page_0744_image_1": {
+    "name": "Regio 6, Insula 9, Property 2, Room 24",
+    "scope": "room",
+    "lat": 40.7523871,
+    "lon": 14.4835162
+  },
+  "Volume_04_Page_0532_image_4": {
+    "name": "Regio 6, Insula 8",
+    "scope": "insula",
+    "lat": 40.750956,
+    "lon": 14.4837418
+  },
+  "Volume_07_Page_0281_image_1": {
+    "name": "Regio 7, Insula 7, Property 18, Room 4",
+    "scope": "room",
+    "lat": 40.7496077,
+    "lon": 14.48388
+  },
+  "Volume_04_Page_0684_image_1": {
+    "name": "Regio 6, Insula 9, Property 2, Room 8",
+    "scope": "room",
+    "lat": 40.7522534,
+    "lon": 14.483496
+  },
+  "Volume_04_Page_0013_image_2": {
+    "name": "Regio 6, Insula 1, Property 7, Room 2",
+    "scope": "room",
+    "lat": 40.751626,
+    "lon": 14.4817393
+  },
+  "Volume_08_Page_0964_image_1": {
+    "name": "Regio 9, Insula 1, Property 22, Room c",
+    "scope": "room",
+    "lat": 40.7501899,
+    "lon": 14.4884446
+  },
+  "Volume_04_Page_0741_image_2": {
+    "name": "Regio 6, Insula 9, Property 2, Room 24",
+    "scope": "room",
+    "lat": 40.7523871,
+    "lon": 14.4835162
+  },
+  "Volume_03_Page_0602_image_2": {
+    "name": "Regio 5, Insula 1, Property 23, Room i",
+    "scope": "room",
+    "lat": 40.752087,
+    "lon": 14.4859032
+  },
+  "Volume_07_Page_0449_image_1": {
+    "name": "Regio 7, Insula 11, Property 6, Room f",
+    "scope": "room",
+    "lat": 40.7500333,
+    "lon": 14.4864542
+  },
+  "Volume_08_Page_0017_image_3": {
+    "name": "Regio 8, Insula 1, Property 1, Room 2",
+    "scope": "room",
+    "lat": 40.748695,
+    "lon": 14.4844512
+  },
+  "Volume_03_Page_0008_image_1": {
+    "name": "Regio 2, Insula 1, Property 5, Room 2",
+    "scope": "room",
+    "lat": 40.7516125,
+    "lon": 14.4921102
+  },
+  "Volume_06_Page_1091_image_2": {
+    "name": "Regio 7, Insula 4, Property 31, Room 33",
+    "scope": "room",
+    "lat": 40.7506312,
+    "lon": 14.4854795
+  },
+  "Volume_05_Page_0818_image_1": {
+    "name": "Regio 6, Insula 16, Property 7, Room o",
+    "scope": "room",
+    "lat": 40.752151,
+    "lon": 14.4848502
+  },
+  "Volume_02_Page_0792_image_1": {
+    "name": "Regio 1, Insula 12, Property 9, Room 7",
+    "scope": "room",
+    "lat": 40.7507407,
+    "lon": 14.4916817
+  },
+  "Volume_07_Page_0532_image_1": {
+    "name": "Regio 7, Insula 12, Property 18, Room f",
+    "scope": "room",
+    "lat": 40.7502481,
+    "lon": 14.4868381
+  },
+  "Volume_02_Page_0801_image_1": {
+    "name": "Regio 1, Insula 12, Property 11, Room 4",
+    "scope": "room",
+    "lat": 40.7506093,
+    "lon": 14.4915504
+  },
+  "Volume_09_Page_1007_image_2": {
+    "name": "Regio 9, Insula 8, Property 3, Room 33",
+    "scope": "room",
+    "lat": 40.751863,
+    "lon": 14.4882314
+  },
+  "Volume_06_Page_0623_image_2": {
+    "name": "Regio 7, Insula 2, Property 20, Room c",
+    "scope": "room",
+    "lat": 40.750952,
+    "lon": 14.4859543
+  },
+  "Volume_05_Page_0069_image_2": {
+    "name": "Regio 6, Insula 11, Property 8, Room 50",
+    "scope": "room",
+    "lat": 40.7522329,
+    "lon": 14.4838488
+  },
+  "Volume_05_Page_0127_image_2": {
+    "name": "Regio 6, Insula 12, Property 2, Room 39",
+    "scope": "room",
+    "lat": 40.7515353,
+    "lon": 14.4843978
+  },
+  "Volume_10_Page_0401_image_1": {
+    "name": "Regio 9, Insula 14, Property 4, Room 3",
+    "scope": "room",
+    "lat": 40.7524281,
+    "lon": 14.4892011
+  },
+  "Volume_09_Page_0010_image_2": {
+    "name": "Regio 9, Insula 2, Property 16, Room b",
+    "scope": "room",
+    "lat": 40.7506381,
+    "lon": 14.4880453
+  },
+  "Volume_10_Page_0249_image_2": {
+    "name": "Regio 9, Insula 13, Property 1, Room ee",
+    "scope": "room",
+    "lat": 40.7513249,
+    "lon": 14.489979
+  },
+  "Volume_09_Page_1079_image_1": {
+    "name": "Regio 9, Insula 8, Property 3, Room 44",
+    "scope": "room",
+    "lat": 40.7519662,
+    "lon": 14.4878791
+  },
+  "Volume_02_Page_0655_image_1": {
+    "name": "Regio 1, Insula 11, Property 16",
+    "scope": "property",
+    "lat": 40.7508482,
+    "lon": 14.4909373
+  },
+  "Volume_04_Page_0442_image_2": {
+    "name": "Regio 6, Insula 7, Property 19, Room 8",
+    "scope": "room",
+    "lat": 40.7519205,
+    "lon": 14.4831191
+  },
+  "Volume_05_Page_0154_image_2": {
+    "name": "Regio 6, Insula 13, Property 2, Room 20",
+    "scope": "room",
+    "lat": 40.751454,
+    "lon": 14.4848306
+  },
+  "Volume_04_Page_0560_image_1": {
+    "name": "Regio 6, Insula 8",
+    "scope": "insula",
+    "lat": 40.750956,
+    "lon": 14.4837418
+  },
+  "Volume_09_Page_0932_image_1": {
+    "name": "Regio 9, Insula 8, Property 3, Room n",
+    "scope": "room",
+    "lat": 40.7522336,
+    "lon": 14.4878444
+  },
+  "Volume_01_Page_0673_image_1": {
+    "name": "Regio 1, Insula 7",
+    "scope": "insula",
+    "lat": 40.7502885,
+    "lon": 14.4899336
+  },
+  "Volume_05_Page_0362_image_2": {
+    "name": "Regio 6, Insula 14",
+    "scope": "insula",
+    "lat": 40.7517314,
+    "lon": 14.4854511
+  },
+  "Volume_07_Page_0629_image_2": {
+    "name": "Regio 7, Insula 13, Property 4, Room h",
+    "scope": "room",
+    "lat": 40.7494862,
+    "lon": 14.4862445
+  },
+  "Volume_06_Page_0643_image_1": {
+    "name": "Regio 7, Insula 2, Property 20, Room s",
+    "scope": "room",
+    "lat": 40.7507515,
+    "lon": 14.4860534
+  },
+  "Volume_06_Page_0619_image_2": {
+    "name": "Regio 7, Insula 2, Property 20, Room b",
+    "scope": "room",
+    "lat": 40.7508567,
+    "lon": 14.4859392
+  },
+  "Volume_02_Page_0219_image_1": {
+    "name": "Regio 1, Insula 9, Property 13, Room k",
+    "scope": "room",
+    "lat": 40.7503243,
+    "lon": 14.4907245
+  },
+  "Volume_05_Page_0968_image_1": {
+    "name": "Regio 6, Insula 16, Property 32, Room e",
+    "scope": "room",
+    "lat": 40.7524777,
+    "lon": 14.4846725
+  },
+  "Volume_10_Page_0216_image_1": {
+    "name": "Regio 9, Insula 13, Property 1, Room cc",
+    "scope": "room",
+    "lat": 40.7512461,
+    "lon": 14.490113
+  },
+  "Volume_06_Page_0485_image_2": {
+    "name": "Regio 7, Insula 2, Property 6, Room g",
+    "scope": "room",
+    "lat": 40.7509378,
+    "lon": 14.4867066
+  },
+  "Volume_08_Page_0019_image_1": {
+    "name": "Regio 8, Insula 1, Property 1, Room 3",
+    "scope": "room",
+    "lat": 40.7486014,
+    "lon": 14.4841382
+  },
+  "Volume_02_Page_0545_image_2": {
+    "name": "Regio 1, Insula 11, Property 6, Room 4",
+    "scope": "room",
+    "lat": 40.7511019,
+    "lon": 14.4910573
+  },
+  "Volume_07_Page_0649_image_2": {
+    "name": "Regio 7, Insula 13, Property 8",
+    "scope": "property",
+    "lat": 40.7495962,
+    "lon": 14.4863282
+  },
+  "Volume_04_Page_0827_image_2": {
+    "name": "Regio 6, Insula 9, Property 3, Room 3",
+    "scope": "room",
+    "lat": 40.7520401,
+    "lon": 14.4834148
+  },
+  "Volume_02_Page_0080_image_1": {
+    "name": "Regio 1, Insula 9, Property 5, Room 11",
+    "scope": "room",
+    "lat": 40.7508784,
+    "lon": 14.4907043
+  },
+  "Volume_05_Page_0147_image_1": {
+    "name": "Regio 6, Insula 13, Property 2, Room 8",
+    "scope": "room",
+    "lat": 40.7512693,
+    "lon": 14.4849484
+  },
+  "Volume_04_Page_0369_image_1": {
+    "name": "Regio 6, Insula 7, Property 3, Room 12",
+    "scope": "room",
+    "lat": 40.7516228,
+    "lon": 14.4833029
+  },
+  "Volume_01_Page_0302_image_1": {
+    "name": "Regio 1, Insula 6, Property 4, Room e",
+    "scope": "room",
+    "lat": 40.7502349,
+    "lon": 14.4893013
+  },
+  "Volume_05_Page_0046_image_1": {
+    "name": "Regio 6, Insula 11",
+    "scope": "insula",
+    "lat": 40.7522935,
+    "lon": 14.4839305
+  },
+  "Volume_07_Page_0418_image_1": {
+    "name": "Regio 7, Insula 10, Property 3, Room s",
+    "scope": "room",
+    "lat": 40.7497755,
+    "lon": 14.4862297
+  },
+  "Volume_06_Page_0445_image_2": {
+    "name": "Regio 7, Insula 1, Property 40, Room 17",
+    "scope": "room",
+    "lat": 40.7503731,
+    "lon": 14.4868624
+  },
+  "Volume_09_Page_0998_image_1": {
+    "name": "Regio 9, Insula 8, Property 3, Room 33",
+    "scope": "room",
+    "lat": 40.751863,
+    "lon": 14.4882314
+  },
+  "Volume_03_Page_0014_image_1": {
+    "name": "Regio 2, Insula 1, Property 10, Room 3",
+    "scope": "room",
+    "lat": 40.7511253,
+    "lon": 14.4921787
+  },
+  "Volume_02_Page_1006_image_2": {
+    "name": "Regio 1, Insula 16, Property 4, Room 3",
+    "scope": "room",
+    "lat": 40.7503272,
+    "lon": 14.4913171
+  },
+  "Volume_06_Page_1081_image_1": {
+    "name": "Regio 7, Insula 4, Property 31, Room 31",
+    "scope": "room",
+    "lat": 40.7507125,
+    "lon": 14.4854864
+  },
+  "Volume_09_Page_0907_image_1": {
+    "name": "Regio 9, Insula 8, Property 3, Room 2",
+    "scope": "room",
+    "lat": 40.7522596,
+    "lon": 14.4879669
+  },
+  "Volume_04_Page_0530_image_2": {
+    "name": "Regio 6, Insula 8",
+    "scope": "insula",
+    "lat": 40.750956,
+    "lon": 14.4837418
+  },
+  "Volume_06_Page_0411_image_1": {
+    "name": "Regio 7, Insula 1, Property 40, Room 11",
+    "scope": "room",
+    "lat": 40.7504357,
+    "lon": 14.4867508
+  },
+  "Volume_09_Page_0482_image_1": {
+    "name": "Regio 9, Insula 5, Property 6, Room r",
+    "scope": "room",
+    "lat": 40.7518025,
+    "lon": 14.4873325
+  },
+  "Volume_01_Page_0048_image_1": {
+    "name": "Regio 1, Insula 2, Property 20, Room f",
+    "scope": "room",
+    "lat": 40.7491246,
+    "lon": 14.4898507
+  },
+  "Volume_09_Page_0702_image_1": {
+    "name": "Regio 9, Insula 5, Property 18, Room g",
+    "scope": "room",
+    "lat": 40.751613,
+    "lon": 14.4873306
+  },
+  "Volume_07_Page_0921_image_3": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_02_Page_0355_image_3": {
+    "name": "Regio 1, Insula 10, Property 4, Room 19",
+    "scope": "room",
+    "lat": 40.7496412,
+    "lon": 14.4901048
+  },
+  "Volume_08_Page_0147_image_2": {
+    "name": "Regio 8, Insula 2",
+    "scope": "insula",
+    "lat": 40.7482727,
+    "lon": 14.4851172
+  },
+  "Volume_10_Page_0238_image_1": {
+    "name": "Regio 9",
+    "scope": "regio",
+    "lat": 40.7513936,
+    "lon": 14.488479
+  },
+  "Volume_03_Page_0034_image_2": {
+    "name": "Regio 2, Insula 1, Property 12, Room 3",
+    "scope": "room",
+    "lat": 40.7513579,
+    "lon": 14.4919959
+  },
+  "Volume_06_Page_0235_image_2": {
+    "name": "Regio 7, Insula 1, Property 25, Room 3",
+    "scope": "room",
+    "lat": 40.750195,
+    "lon": 14.4871835
+  },
+  "Volume_06_Page_0613_image_2": {
+    "name": "Regio 7, Insula 2, Property 18, Room v",
+    "scope": "room",
+    "lat": 40.7505818,
+    "lon": 14.4861692
+  },
+  "Volume_08_Page_0354_image_2": {
+    "name": "Regio 8, Insula 2, Property 39",
+    "scope": "property",
+    "lat": 40.7483251,
+    "lon": 14.4874648
+  },
+  "Volume_07_Page_0052_image_2": {
+    "name": "Regio 7, Insula 4, Property 56, Room 11",
+    "scope": "room",
+    "lat": 40.7508526,
+    "lon": 14.4850771
+  },
+  "Volume_04_Page_0524_image_2": {
+    "name": "Regio 6, Insula 7, Property 23, Room 26",
+    "scope": "room",
+    "lat": 40.7524075,
+    "lon": 14.4826252
+  },
+  "Volume_04_Page_0566_image_1": {
+    "name": "Regio 6, Insula 8",
+    "scope": "insula",
+    "lat": 40.750956,
+    "lon": 14.4837418
+  },
+  "Volume_08_Page_0669_image_2": {
+    "name": "Regio 8, Insula 6, Property 1, Room a",
+    "scope": "room",
+    "lat": 40.7485932,
+    "lon": 14.4865115
+  },
+  "Volume_04_Page_0496_image_3": {
+    "name": "Regio 6, Insula 7, Property 23, Room 15",
+    "scope": "room",
+    "lat": 40.7522596,
+    "lon": 14.4827541
+  },
+  "Volume_04_Page_0361_image_1": {
+    "name": "Regio 6, Insula 6, Property 1, Room 9",
+    "scope": "room",
+    "lat": 40.750711,
+    "lon": 14.4833931
+  },
+  "Volume_02_Page_0899_image_1": {
+    "name": "Regio 1, Insula 13, Property 8, Room 3",
+    "scope": "room",
+    "lat": 40.7511686,
+    "lon": 14.492028
+  },
+  "Volume_03_Page_0382_image_1": {
+    "name": "Regio 3, Insula 2, Property 1, Room p",
+    "scope": "room",
+    "lat": 40.751381,
+    "lon": 14.4909393
+  },
+  "Volume_06_Page_0281_image_2": {
+    "name": "Regio 7, Insula 1, Property 25, Room 10",
+    "scope": "room",
+    "lat": 40.750233,
+    "lon": 14.4870872
+  },
+  "Volume_04_Page_0491_image_2": {
+    "name": "Regio 6, Insula 7, Property 23, Room 10",
+    "scope": "room",
+    "lat": 40.752255,
+    "lon": 14.4828687
+  },
+  "Volume_03_Page_0494_image_1": {
+    "name": "Regio 5, Insula 1, Property 7, Room 7",
+    "scope": "room",
+    "lat": 40.7518706,
+    "lon": 14.4864982
+  },
+  "Volume_04_Page_0912_image_3": {
+    "name": "Regio 6, Insula 9, Property 6, Room 42",
+    "scope": "room",
+    "lat": 40.7518476,
+    "lon": 14.4837436
+  },
+  "Volume_06_Page_0533_image_2": {
+    "name": "Regio 7, Insula 2, Property 16, Room a",
+    "scope": "room",
+    "lat": 40.7510411,
+    "lon": 14.4862101
+  },
+  "Volume_04_Page_0706_image_1": {
+    "name": "Regio 6, Insula 9, Property 2, Room 16",
+    "scope": "room",
+    "lat": 40.7523488,
+    "lon": 14.4833493
+  },
+  "Volume_04_Page_0696_image_1": {
+    "name": "Regio 6, Insula 9, Property 2, Room 14",
+    "scope": "room",
+    "lat": 40.7521909,
+    "lon": 14.483487
+  },
+  "Volume_07_Page_0399_image_1": {
+    "name": "Regio 7, Insula 10, Property 3, Room g",
+    "scope": "room",
+    "lat": 40.7498285,
+    "lon": 14.4859643
+  },
+  "Volume_09_Page_0952_image_2": {
+    "name": "Regio 9, Insula 8, Property 3, Room 7",
+    "scope": "room",
+    "lat": 40.7521651,
+    "lon": 14.487967
+  },
+  "Volume_05_Page_0575_image_3": {
+    "name": "Regio 6, Insula 15, Property 2, Room g",
+    "scope": "room",
+    "lat": 40.7522953,
+    "lon": 14.4844306
+  },
+  "Volume_07_Page_0584_image_4": {
+    "name": "Regio 7, Insula 12, Property 26, Room k",
+    "scope": "room",
+    "lat": 40.7502994,
+    "lon": 14.4861075
+  },
+  "Volume_04_Page_0157_image_1": {
+    "name": "Regio 6, Insula 2, Property 11, Room 8",
+    "scope": "room",
+    "lat": 40.7514347,
+    "lon": 14.4822488
+  },
+  "Volume_04_Page_0939_image_1": {
+    "name": "Regio 6, Insula 9, Property 6, Room 44",
+    "scope": "room",
+    "lat": 40.7518984,
+    "lon": 14.4837165
+  },
+  "Volume_10_Page_0150_image_2": {
+    "name": "Regio 9, Insula 9, Property 11, Room c",
+    "scope": "room",
+    "lat": 40.7520918,
+    "lon": 14.4886239
+  },
+  "Volume_03_Page_0740_image_1": {
+    "name": "Regio 5, Insula 2, Property 1, Room w",
+    "scope": "room",
+    "lat": 40.752064,
+    "lon": 14.4863877
+  },
+  "Volume_08_Page_0712_image_2": {
+    "name": "Regio 8, Insula 6, Property 6, Room d",
+    "scope": "room",
+    "lat": 40.7487998,
+    "lon": 14.4867653
+  },
+  "Volume_07_Page_0854_image_1": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_06_Page_0881_image_1": {
+    "name": "Regio 7, Insula 3, Property 21, Room c",
+    "scope": "room",
+    "lat": 40.7512526,
+    "lon": 14.4863032
+  },
+  "Volume_08_Page_0678_image_2": {
+    "name": "Regio 8, Insula 6, Property 1, Room m",
+    "scope": "room",
+    "lat": 40.7486374,
+    "lon": 14.4864206
+  },
+  "Volume_07_Page_0460_image_2": {
+    "name": "Regio 7, Insula 11",
+    "scope": "insula",
+    "lat": 40.7499892,
+    "lon": 14.4866676
+  },
+  "Volume_07_Page_0926_image_4": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_09_Page_0812_image_2": {
+    "name": "Regio 9, Insula 7",
+    "scope": "insula",
+    "lat": 40.7508755,
+    "lon": 14.488246
+  },
+  "Volume_05_Page_0789_image_2": {
+    "name": "Regio 6, Insula 16, Property 7, Room g",
+    "scope": "room",
+    "lat": 40.7523065,
+    "lon": 14.4851253
+  },
+  "Volume_08_Page_0424_image_1": {
+    "name": "Regio 8, Insula 3, Property 24, Room 6",
+    "scope": "room",
+    "lat": 40.7485455,
+    "lon": 14.4860304
+  },
+  "Volume_02_Page_0408_image_1": {
+    "name": "Regio 1, Insula 10, Property 7, Room 9",
+    "scope": "room",
+    "lat": 40.7497161,
+    "lon": 14.4897038
+  },
+  "Volume_08_Page_0709_image_2": {
+    "name": "Regio 8, Insula 6, Property 6, Room c",
+    "scope": "room",
+    "lat": 40.7488065,
+    "lon": 14.4868155
+  },
+  "Volume_04_Page_0777_image_2": {
+    "name": "Regio 6, Insula 9, Property 2, Room 27",
+    "scope": "room",
+    "lat": 40.7525026,
+    "lon": 14.4834437
+  },
+  "Volume_01_Page_0200_image_1": {
+    "name": "Regio 1, Insula 6, Property 2, Room 16",
+    "scope": "room",
+    "lat": 40.7501246,
+    "lon": 14.4895124
+  },
+  "Volume_02_Page_0435_image_1": {
+    "name": "Regio 1, Insula 10",
+    "scope": "insula",
+    "lat": 40.7496637,
+    "lon": 14.4898829
+  },
+  "Volume_05_Page_0184_image_1": {
+    "name": "Regio 6, Insula 13, Property 13, Room d",
+    "scope": "room",
+    "lat": 40.7517333,
+    "lon": 14.4849544
+  },
+  "Volume_04_Page_0788_image_1": {
+    "name": "Regio 6, Insula 9, Property 2, Room 27",
+    "scope": "room",
+    "lat": 40.7525026,
+    "lon": 14.4834437
+  },
+  "Volume_06_Page_1069_image_2": {
+    "name": "Regio 7, Insula 4, Property 31, Room 28",
+    "scope": "room",
+    "lat": 40.7507957,
+    "lon": 14.4853572
+  },
+  "Volume_03_Page_0449_image_3": {
+    "name": "Regio 3, Insula 4, Property 4, Room b",
+    "scope": "room",
+    "lat": 40.7518869,
+    "lon": 14.4916762
+  },
+  "Volume_05_Page_0822_image_1": {
+    "name": "Regio 6, Insula 16, Property 7, Room q",
+    "scope": "room",
+    "lat": 40.7521172,
+    "lon": 14.4849011
+  },
+  "Volume_01_Page_0864_image_1": {
+    "name": "Regio 1, Insula 8, Property 17, Room 9",
+    "scope": "room",
+    "lat": 40.7502638,
+    "lon": 14.4904752
+  },
+  "Volume_04_Page_0710_image_1": {
+    "name": "Regio 6, Insula 9, Property 2, Room 16",
+    "scope": "room",
+    "lat": 40.7523488,
+    "lon": 14.4833493
+  },
+  "Volume_07_Page_0554_image_2": {
+    "name": "Regio 7, Insula 12, Property 22, Room f",
+    "scope": "room",
+    "lat": 40.7502009,
+    "lon": 14.4862961
+  },
+  "Volume_09_Page_0312_image_4": {
+    "name": "Regio 9, Insula 3, Property 5, Room 33",
+    "scope": "room",
+    "lat": 40.75123,
+    "lon": 14.487085
+  },
+  "Volume_08_Page_0144_image_1": {
+    "name": "Regio 8, Insula 2",
+    "scope": "insula",
+    "lat": 40.7482727,
+    "lon": 14.4851172
+  },
+  "Volume_06_Page_0288_image_2": {
+    "name": "Regio 7, Insula 1, Property 25, Room 10",
+    "scope": "room",
+    "lat": 40.750233,
+    "lon": 14.4870872
+  },
+  "Volume_01_Page_0927_image_1": {
+    "name": "Regio 1, Insula 9, Property 1, Room 7",
+    "scope": "room",
+    "lat": 40.7507299,
+    "lon": 14.490445
+  },
+  "Volume_08_Page_0468_image_1": {
+    "name": "Regio 8, Insula 4, Property 4, Room 5",
+    "scope": "room",
+    "lat": 40.7494942,
+    "lon": 14.4874495
+  },
+  "Volume_01_Page_0167_image_2": {
+    "name": "Regio 1, Insula 4, Property 5, Room 58",
+    "scope": "room",
+    "lat": 40.7500094,
+    "lon": 14.488924
+  },
+  "Volume_08_Page_0411_image_1": {
+    "name": "Regio 8, Insula 3, Property 14, Room 11",
+    "scope": "room",
+    "lat": 40.7484904,
+    "lon": 14.4861541
+  },
+  "Volume_05_Page_0252_image_1": {
+    "name": "Regio 6, Insula 14, Property 12, Room 5",
+    "scope": "room",
+    "lat": 40.7515931,
+    "lon": 14.4858078
+  },
+  "Volume_05_Page_0852_image_1": {
+    "name": "Regio 6, Insula 16, Property 15, Room b",
+    "scope": "room",
+    "lat": 40.7526539,
+    "lon": 14.4847727
+  },
+  "Volume_07_Page_0914_image_1": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_05_Page_0486_image_1": {
+    "name": "Regio 6, Insula 15, Property 1, Room e",
+    "scope": "room",
+    "lat": 40.7520297,
+    "lon": 14.4847677
+  },
+  "Volume_05_Page_0316_image_1": {
+    "name": "Regio 6, Insula 14",
+    "scope": "insula",
+    "lat": 40.7517314,
+    "lon": 14.4854511
+  },
+  "Volume_06_Page_0245_image_1": {
+    "name": "Regio 7, Insula 1, Property 25, Room 8",
+    "scope": "room",
+    "lat": 40.7502727,
+    "lon": 14.4871823
+  },
+  "Volume_07_Page_1030_image_1": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_08_Page_0083_image_1": {
+    "name": "Regio 8, Insula 2, Property 14, Room d",
+    "scope": "room",
+    "lat": 40.7482287,
+    "lon": 14.4854704
+  },
+  "Volume_06_Page_1014_image_1": {
+    "name": "Regio 7, Insula 4, Property 31, Room 17",
+    "scope": "room",
+    "lat": 40.7505861,
+    "lon": 14.4854612
+  },
+  "Volume_01_Page_0739_image_2": {
+    "name": "Regio 1, Insula 7, Property 18, Room c",
+    "scope": "room",
+    "lat": 40.750093,
+    "lon": 14.4900943
+  },
+  "Volume_06_Page_0867_image_2": {
+    "name": "Regio 7, Insula 3, Property 13, Room e",
+    "scope": "room",
+    "lat": 40.7513682,
+    "lon": 14.4862193
+  },
+  "Volume_07_Page_0906_image_3": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_03_Page_0437_image_2": {
+    "name": "Regio 3, Insula 4, Property 4, Room d",
+    "scope": "room",
+    "lat": 40.7518071,
+    "lon": 14.4916841
+  },
+  "Volume_03_Page_0073_image_1": {
+    "name": "Regio 2, Insula 2, Property 2, Room f",
+    "scope": "room",
+    "lat": 40.7515117,
+    "lon": 14.4923913
+  },
+  "Volume_07_Page_0675_image_1": {
+    "name": "Regio 7, Insula 14, Property 5, Room 12",
+    "scope": "room",
+    "lat": 40.7497616,
+    "lon": 14.4866933
+  },
+  "Volume_04_Page_0374_image_1": {
+    "name": "Regio 6, Insula 7, Property 6, Room 2",
+    "scope": "room",
+    "lat": 40.7514035,
+    "lon": 14.4833683
+  },
+  "Volume_05_Page_0026_image_1": {
+    "name": "Regio 6, Insula 11",
+    "scope": "insula",
+    "lat": 40.7522935,
+    "lon": 14.4839305
+  },
+  "Volume_07_Page_1105_image_1": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_04_Page_0232_image_2": {
+    "name": "Regio 6, Insula 2, Property 22, Room 1",
+    "scope": "room",
+    "lat": 40.7518984,
+    "lon": 14.4823613
+  },
+  "Volume_01_Page_0074_image_1": {
+    "name": "Regio 1, Insula 3, Property 8, Room r",
+    "scope": "room",
+    "lat": 40.7492684,
+    "lon": 14.4891289
+  },
+  "Volume_08_Page_1023_image_1": {
+    "name": "Regio 9, Insula 1, Property 22, Room l",
+    "scope": "room",
+    "lat": 40.750348,
+    "lon": 14.4884559
+  },
+  "Volume_05_Page_0788_image_1": {
+    "name": "Regio 6, Insula 16, Property 7, Room g",
+    "scope": "room",
+    "lat": 40.7523065,
+    "lon": 14.4851253
+  },
+  "Volume_07_Page_0872_image_2": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_06_Page_0359_image_1": {
+    "name": "Regio 7, Insula 1",
+    "scope": "insula",
+    "lat": 40.7501794,
+    "lon": 14.4872975
+  },
+  "Volume_02_Page_0042_image_3": {
+    "name": "Regio 1, Insula 9, Property 5, Room 10",
+    "scope": "room",
+    "lat": 40.7507985,
+    "lon": 14.4906917
+  },
+  "Volume_10_Page_0335_image_1": {
+    "name": "Regio 9, Insula 13",
+    "scope": "insula",
+    "lat": 40.7511852,
+    "lon": 14.4901851
+  },
+  "Volume_01_Page_0207_image_1": {
+    "name": "Regio 1, Insula 6",
+    "scope": "insula",
+    "lat": 40.7501255,
+    "lon": 14.4893665
+  },
+  "Volume_04_Page_0825_image_1": {
+    "name": "Regio 6, Insula 9, Property 3, Room 3",
+    "scope": "room",
+    "lat": 40.7520401,
+    "lon": 14.4834148
+  },
+  "Volume_06_Page_0123_image_1": {
+    "name": "Regio 6, Insula 17",
+    "scope": "insula",
+    "lat": 40.7499446,
+    "lon": 14.4826412
+  },
+  "Volume_04_Page_0093_image_2": {
+    "name": "Regio 6, Insula 2, Property 4, Room 10",
+    "scope": "room",
+    "lat": 40.7511518,
+    "lon": 14.4825938
+  },
+  "Volume_09_Page_0309_image_1": {
+    "name": "Regio 9, Insula 3, Property 5, Room 29",
+    "scope": "room",
+    "lat": 40.7512627,
+    "lon": 14.4870562
+  },
+  "Volume_06_Page_0105_image_1": {
+    "name": "Regio 6",
+    "scope": "regio",
+    "lat": 40.7516839,
+    "lon": 14.4835302
+  },
+  "Volume_10_Page_0379_image_1": {
+    "name": "Regio 9, Insula 14, Property 4, Room e",
+    "scope": "room",
+    "lat": 40.7528093,
+    "lon": 14.4891777
+  },
+  "Volume_05_Page_0729_image_3": {
+    "name": "Regio 6, Insula 16, Property 7, Room c",
+    "scope": "room",
+    "lat": 40.7524017,
+    "lon": 14.485135
+  },
+  "Volume_04_Page_0194_image_2": {
+    "name": "Regio 6, Insula 2, Property 14, Room 11",
+    "scope": "room",
+    "lat": 40.7517521,
+    "lon": 14.4822171
+  },
+  "Volume_08_Page_0578_image_2": {
+    "name": "Regio 8, Insula 5, Property 15, Room c",
+    "scope": "room",
+    "lat": 40.749083,
+    "lon": 14.4866533
+  },
+  "Volume_09_Page_0215_image_2": {
+    "name": "Regio 9, Insula 3, Property 5, Room 7",
+    "scope": "room",
+    "lat": 40.7510845,
+    "lon": 14.4869446
+  },
+  "Volume_04_Page_0160_image_2": {
+    "name": "Regio 6, Insula 2, Property 12, Room 2",
+    "scope": "room",
+    "lat": 40.7515209,
+    "lon": 14.4822745
+  },
+  "Volume_09_Page_0074_image_1": {
+    "name": "Regio 9, Insula 2, Property 18, Room h",
+    "scope": "room",
+    "lat": 40.7507843,
+    "lon": 14.4877716
+  },
+  "Volume_06_Page_1002_image_1": {
+    "name": "Regio 7, Insula 4, Property 31, Room 4",
+    "scope": "room",
+    "lat": 40.7504172,
+    "lon": 14.4853671
+  },
+  "Volume_07_Page_0646_image_1": {
+    "name": "Regio 7, Insula 13, Property 8, Room 8",
+    "scope": "room",
+    "lat": 40.7496868,
+    "lon": 14.4863075
+  },
+  "Volume_05_Page_0237_image_1": {
+    "name": "Regio 6, Insula 13, Property 19, Room s",
+    "scope": "room",
+    "lat": 40.7516127,
+    "lon": 14.4849983
+  },
+  "Volume_08_Page_1122_image_1": {
+    "name": "Regio 9, Insula 2",
+    "scope": "insula",
+    "lat": 40.7507368,
+    "lon": 14.4876795
+  },
+  "Volume_09_Page_0997_image_1": {
+    "name": "Regio 9, Insula 8, Property 3, Room 33",
+    "scope": "room",
+    "lat": 40.751863,
+    "lon": 14.4882314
+  },
+  "Volume_06_Page_0231_image_1": {
+    "name": "Regio 7, Insula 1, Property 25, Room 1",
+    "scope": "room",
+    "lat": 40.7501494,
+    "lon": 14.4870969
+  },
+  "Volume_07_Page_0425_image_1": {
+    "name": "Regio 7, Insula 10, Property 5, Room b",
+    "scope": "room",
+    "lat": 40.7498841,
+    "lon": 14.4859562
+  },
+  "Volume_06_Page_0378_image_2": {
+    "name": "Regio 7, Insula 1",
+    "scope": "insula",
+    "lat": 40.7501794,
+    "lon": 14.4872975
+  },
+  "Volume_01_Page_0490_image_2": {
+    "name": "Regio 1, Insula 7, Property 1, Room 3",
+    "scope": "room",
+    "lat": 40.7504471,
+    "lon": 14.4895557
+  },
+  "Volume_09_Page_1101_image_1": {
+    "name": "Regio 9, Insula 8, Property 3, Room 50",
+    "scope": "room",
+    "lat": 40.7518437,
+    "lon": 14.4878964
+  },
+  "Volume_03_Page_0998_image_1": {
+    "name": "Regio 5, Insula 4, Property a, Room 5",
+    "scope": "room",
+    "lat": 40.7527716,
+    "lon": 14.4878596
+  },
+  "Volume_01_Page_0534_image_1": {
+    "name": "Regio 1, Insula 7, Property 1, Room 16",
+    "scope": "room",
+    "lat": 40.7504276,
+    "lon": 14.4897938
+  },
+  "Volume_08_Page_0999_image_2": {
+    "name": "Regio 9, Insula 1, Property 22, Room y",
+    "scope": "room",
+    "lat": 40.7504823,
+    "lon": 14.488198
+  },
+  "Volume_09_Page_1090_image_2": {
+    "name": "Regio 9, Insula 8, Property 3, Room 47",
+    "scope": "room",
+    "lat": 40.7519595,
+    "lon": 14.4877944
+  },
+  "Volume_07_Page_0620_image_1": {
+    "name": "Regio 7, Insula 13, Property 4, Room f",
+    "scope": "room",
+    "lat": 40.7494988,
+    "lon": 14.4861577
+  },
+  "Volume_07_Page_0943_image_1": {
+    "name": "Regio 7, Insula 16",
+    "scope": "insula",
+    "lat": 40.7490903,
+    "lon": 14.4830872
+  },
+  "Volume_06_Page_0311_image_3": {
+    "name": "Regio 7, Insula 1, Property 25, Room 21",
+    "scope": "room",
+    "lat": 40.7502277,
+    "lon": 14.4873888
+  },
+  "Volume_05_Page_0336_image_2": {
+    "name": "Regio 6, Insula 14, Property 25, Room d",
+    "scope": "room",
+    "lat": 40.7519414,
+    "lon": 14.4854644
+  },
+  "Volume_09_Page_0543_image_2": {
+    "name": "Regio 9, Insula 5, Property 11, Room e",
+    "scope": "room",
+    "lat": 40.7520408,
+    "lon": 14.4874476
+  },
+  "Volume_04_Page_0140_image_1": {
+    "name": "Regio 6, Insula 2, Property 4, Room 34",
+    "scope": "room",
+    "lat": 40.7510283,
+    "lon": 14.4827289
+  },
+  "Volume_02_Page_0744_image_2": {
+    "name": "Regio 1, Insula 12, Property 5, Room 7",
+    "scope": "room",
+    "lat": 40.7512159,
+    "lon": 14.4914599
+  },
+  "Volume_07_Page_0160_image_1": {
+    "name": "Regio 7, Insula 5, Property 2, Room c",
+    "scope": "room",
+    "lat": 40.7503536,
+    "lon": 14.4839456
+  },
+  "Volume_06_Page_0791_image_2": {
+    "name": "Regio 7, Insula 2, Property 48, Room e",
+    "scope": "room",
+    "lat": 40.7507184,
+    "lon": 14.4864597
+  },
+  "Volume_02_Page_0485_image_2": {
+    "name": "Regio 1, Insula 10",
+    "scope": "insula",
+    "lat": 40.7496637,
+    "lon": 14.4898829
+  },
+  "Volume_01_Page_0878_image_1": {
+    "name": "Regio 1, Insula 8, Property 17, Room 14",
+    "scope": "room",
+    "lat": 40.750266,
+    "lon": 14.4902762
+  },
+  "Volume_08_Page_0516_image_1": {
+    "name": "Regio 8, Insula 4, Property 4, Room 33",
+    "scope": "room",
+    "lat": 40.7492738,
+    "lon": 14.4877352
+  },
+  "Volume_07_Page_0256_image_2": {
+    "name": "Regio 7, Insula 7",
+    "scope": "insula",
+    "lat": 40.7492354,
+    "lon": 14.4841834
+  },
+  "Volume_07_Page_0170_image_1": {
+    "name": "Regio 7, Insula 5, Property 2, Room e",
+    "scope": "room",
+    "lat": 40.7503629,
+    "lon": 14.4839147
+  },
+  "Volume_03_Page_0978_image_1": {
+    "name": "Regio 5, Insula 4, Property a, Room 2",
+    "scope": "room",
+    "lat": 40.7528061,
+    "lon": 14.4878131
+  },
+  "Volume_06_Page_0663_image_2": {
+    "name": "Regio 7, Insula 2, Property 22, Room e",
+    "scope": "room",
+    "lat": 40.7508939,
+    "lon": 14.4857561
+  }
+}

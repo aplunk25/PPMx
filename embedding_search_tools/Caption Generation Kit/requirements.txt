@@ -1,0 +1,6 @@
+numpy
+pandas
+Pillow
+requests
+torch
+open_clip_torch
