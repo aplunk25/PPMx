@@ -90,6 +90,18 @@ The first search loads OpenCLIP and may download its model weights. Set `PYTHON_
 
 The image and caption similarity sliders control the minimum cosine similarity thresholds.
 
+## Network Graph & Room Artwork Join
+
+Generate the domestic room subgraph metrics and room-to-artwork lookup index:
+
+```bash
+python pompeii_segmentation/v3/build_subgraphs.py \
+  --rooms pompeii_segmentation/v3/rooms_v3_wgs84.geojson \
+  --openings pompeii_segmentation/v3/openings_v3_wgs84.geojson \
+  --output static/data/frontend_graph_data.json
+
+python pompeii_segmentation/v3/join_artworks_to_graph.py
+```
 ## Contact
 
 For any inquiries, please contact the project owners:
