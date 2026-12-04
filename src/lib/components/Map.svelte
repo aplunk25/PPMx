@@ -20,7 +20,8 @@
     PPMGeoJSONFeatureCollection,
     ResultMarker,
     FrontendGraphData,
-    NetworkMetric
+    NetworkMetric,
+    RoomArtworkSummary
   } from '$lib/types';
 
   export let geojson: PPMGeoJSONFeatureCollection;
@@ -37,6 +38,8 @@
   // Trimmed export of pompeii_segmentation/v3/rooms_v3_wgs84.geojson (see export_web.py)
   const segmentationURL = '/data/pompeii_rooms_v3.geojson';
   const networkGraphURL = '/data/frontend_graph_data.json';
+  const roomArtworksURL = '/data/room_artworks_index.json';
+  let roomArtworksIndex: Record<string, RoomArtworkSummary> = {};
   let allNodeFeatures: any[] = [];
   let allEdgeFeatures: any[] = [];
   let networkLoaded = false;
@@ -47,9 +50,15 @@
     networkLoading = true;
 
     try {
-      const res = await fetch(networkGraphURL);
-      if (!res.ok) return;
-      const graph: FrontendGraphData = await res.json();
+      const [graphRes, artRes] = await Promise.all([
+        fetch(networkGraphURL),
+        fetch(roomArtworksURL)
+      ]);
+      if (!graphRes.ok) return;
+      const graph: FrontendGraphData = await graphRes.json();
+      if (artRes.ok) {
+        roomArtworksIndex = await artRes.json();
+      }
 
       const nodeMap = new Map(graph.nodes.map((n) => [n.id, n]));
 
@@ -243,10 +252,16 @@
         <Popup openOn="click" let:features>
           {#if features?.[0]?.properties}
             {@const p = features[0].properties}
-            <div class="space-y-1 text-xs text-slate-900">
+            {@const artInfo = roomArtworksIndex[String(p.node_id)]}
+            <div class="max-w-xs space-y-1 text-xs text-slate-900">
               <div class="text-sm font-bold text-primary-600">
                 Room #{p.node_id} ({p.house_id})
               </div>
+              {#if artInfo?.ppm_names?.length}
+                <div class="text-[11px] font-medium text-slate-600">
+                  {artInfo.ppm_names.join(' / ')}
+                </div>
+              {/if}
               <div class:font-bold={selectedMetric === 'eigenvector_centrality'}>
                 <strong>Eigenvector Centrality:</strong>
                 {Number(p.eigenvector_centrality).toFixed(4)}
@@ -280,6 +295,47 @@
                 <strong>Street Entrance:</strong>
                 {p.is_entrance ? 'Yes (Fauces / Shop)' : 'No (Interior)'}
               </div>
+
+              <hr class="my-1 border-slate-300" />
+              {#if artInfo && artInfo.count > 0}
+                <div class="font-semibold text-primary-700">
+                  Archived PPM Artworks ({artInfo.count})
+                </div>
+                <div class="max-h-44 space-y-1.5 overflow-y-auto pr-1">
+                  {#each artInfo.items as art}
+                    <a
+                      href={art.imageURL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-start gap-2 rounded p-1 hover:bg-slate-100"
+                    >
+                      <img
+                        src={art.imageURL}
+                        alt={art.id}
+                        loading="lazy"
+                        class="h-10 w-10 shrink-0 rounded object-cover"
+                      />
+                      <div class="min-w-0">
+                        <div class="font-semibold text-tertiary-700">
+                          Vol. {art.volume}, p. {art.page}
+                        </div>
+                        <div class="line-clamp-2 text-[11px] text-slate-700">
+                          {art.caption || art.id}
+                        </div>
+                      </div>
+                    </a>
+                  {/each}
+                </div>
+                {#if artInfo.count > artInfo.items.length}
+                  <div class="text-[10px] italic text-slate-500">
+                    Showing {artInfo.items.length} of {artInfo.count} artworks in this room
+                  </div>
+                {/if}
+              {:else}
+                <div class="italic text-slate-500">
+                  No room-level PPM artworks linked to this node.
+                </div>
+              {/if}
             </div>
           {/if}
         </Popup>

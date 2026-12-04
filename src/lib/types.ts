@@ -83,3 +83,17 @@ export type FrontendGraphData = {
   nodes: GraphNode[];
   links: GraphLink[];
 };
+
+export type RoomArtworkItem = {
+  id: string;
+  volume: number | null;
+  page: number | null;
+  imageURL: string;
+  caption: string;
+};
+
+export type RoomArtworkSummary = {
+  count: number;
+  ppm_names: string[];
+  items: RoomArtworkItem[];
+};
