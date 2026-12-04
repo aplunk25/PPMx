@@ -37,11 +37,13 @@
   // Trimmed export of pompeii_segmentation/v3/rooms_v3_wgs84.geojson (see export_web.py)
   const segmentationURL = '/data/pompeii_rooms_v3.geojson';
   const networkGraphURL = '/data/frontend_graph_data.json';
-  let networkGeojson: any = null;
+  let allNodeFeatures: any[] = [];
+  let allEdgeFeatures: any[] = [];
+  let networkLoaded = false;
   let networkLoading = false;
 
   const loadNetworkGraph = async () => {
-    if (!browser || networkGeojson || networkLoading) return;
+    if (!browser || networkLoaded || networkLoading) return;
     networkLoading = true;
 
     try {
@@ -51,7 +53,7 @@
 
       const nodeMap = new Map(graph.nodes.map((n) => [n.id, n]));
 
-      const edgeFeatures = graph.links
+      allEdgeFeatures = graph.links
         .map((link) => {
           const src = nodeMap.get(link.source);
           const tgt = nodeMap.get(link.target);
@@ -60,6 +62,8 @@
           return {
             type: 'Feature',
             properties: {
+              source_id: link.source,
+              target_id: link.target,
               edge_type: link.edge_type ?? 'doorway',
               width_m: link.width_m ?? null
             },
@@ -71,7 +75,7 @@
         })
         .filter(Boolean);
 
-      const nodeFeatures = graph.nodes
+      allNodeFeatures = graph.nodes
         .filter((n) => Array.isArray(n.centroid) && n.centroid.length === 2)
         .map((n) => ({
           type: 'Feature',
@@ -96,10 +100,7 @@
           }
         }));
 
-      networkGeojson = {
-        type: 'FeatureCollection',
-        features: [...edgeFeatures, ...nodeFeatures]
-      };
+      networkLoaded = true;
     } catch (err) {
       console.error('Failed to load network graph:', err);
     } finally {
@@ -110,6 +111,29 @@
   $: if (browser && showNetwork) {
     loadNetworkGraph();
   }
+
+  $: networkGeojson = (() => {
+    if (!networkLoaded) return null;
+    const threshold = Number(minMetricScore);
+    const visibleNodes =
+      threshold <= 0
+        ? allNodeFeatures
+        : allNodeFeatures.filter((f) => (f.properties[selectedMetric] ?? 0) >= threshold);
+
+    const visibleIds = new Set(visibleNodes.map((f) => f.properties.node_id));
+    const visibleEdges =
+      threshold <= 0
+        ? allEdgeFeatures
+        : allEdgeFeatures.filter(
+            (f) => visibleIds.has(f.properties.source_id) && visibleIds.has(f.properties.target_id)
+          );
+
+    return {
+      type: 'FeatureCollection' as const,
+      features: [...visibleEdges, ...visibleNodes]
+    };
+  })();
+
   const segmentationColor: ExpressionSpecification = [
     'match',
     ['get', 'node_class'],
@@ -188,11 +212,7 @@
 
       <CircleLayer
         hoverCursor="pointer"
-        filter={[
-          'all',
-          ['==', ['geometry-type'], 'Point'],
-          ['>=', ['coalesce', ['get', selectedMetric], 0], minMetricScore]
-        ]}
+        filter={['==', ['geometry-type'], 'Point']}
         paint={{
           'circle-color': [
             'interpolate',

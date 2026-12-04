@@ -314,8 +314,8 @@
           {showRegios}
           {showSegmentation}
           {showNetwork}
-          {resultMarkers},
-          {selectedMetric},
+          {resultMarkers}
+          {selectedMetric}
           {minMetricScore}
         />
       </div>
