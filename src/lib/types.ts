@@ -46,6 +46,12 @@ export type PPMItem = {
   captionVector?: number[];
 };
 
+export type NetworkMetric =
+  | 'betweenness_centrality'
+  | 'eigenvector_centrality'
+  | 'hub_score'
+  | 'authority_score';
+
 export type GraphNode = {
   id: number;
   node_id: number;
@@ -57,6 +63,9 @@ export type GraphNode = {
   betweenness_centrality: number;
   closeness_centrality: number;
   degree_centrality: number;
+  eigenvector_centrality: number;
+  hub_score: number;
+  authority_score: number;
   step_depth: number;
   house_id: string | null;
   house_room_count: number;

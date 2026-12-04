@@ -17,6 +17,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 import networkx as nx
+import numpy as np
 
 
 def build_ppm_subgraphs(
@@ -163,6 +164,9 @@ def build_ppm_subgraphs(
     step_depth_map = {}
     house_id_map = {}
     house_size_map = {}
+    eigenvector_map = {}
+    hub_map = {}
+    authority_map = {}
 
     components = list(nx.connected_components(G_houses))
     components.sort(key=len, reverse=True)
@@ -195,10 +199,65 @@ def build_ppm_subgraphs(
                 if target not in depths or dist < depths[target]:
                     depths[target] = dist
 
+        # 1. Eigenvector Centrality (undirected prestige core)
+        if comp_size == 1:
+            ev = {n: 0.0 for n in comp_nodes}
+        elif comp_size == 2:
+            ev = {n: 1.0 for n in comp_nodes}
+        else:
+            try:
+                raw_ev = nx.eigenvector_centrality_numpy(subG)
+            except Exception:
+                raw_ev = nx.eigenvector_centrality(subG, max_iter=1000, tol=1e-6)
+            ev_max = max(abs(v) for v in raw_ev.values()) or 1.0
+            ev = {n: abs(v) / ev_max for n, v in raw_ev.items()}
+
+        # 2. HITS Hubs & Authorities (directed by inward step_depth from street)
+        if comp_size == 1:
+            hubs = {n: 0.0 for n in comp_nodes}
+            auths = {n: 0.0 for n in comp_nodes}
+        else:
+            dirG = nx.DiGraph()
+            dirG.add_nodes_from(comp_nodes)
+            for u, v in subG.edges():
+                du = depths.get(u, -1)
+                dv = depths.get(v, -1)
+                if du >= 0 and dv >= 0 and du != dv:
+                    if du < dv:
+                        dirG.add_edge(u, v)
+                    else:
+                        dirG.add_edge(v, u)
+                else:
+                    # Same depth or no street entrance: bidirectional peer link
+                    dirG.add_edge(u, v)
+                    dirG.add_edge(v, u)
+
+            try:
+                raw_h, raw_a = nx.hits(dirG, max_iter=1000, tol=1e-6, normalized=True)
+            except nx.PowerIterationFailedConvergence:
+                nodes = list(comp_nodes)
+                A = nx.to_numpy_array(dirG, nodelist=nodes, dtype=float)
+                if A.sum() == 0:
+                    raw_h = {n: 0.0 for n in nodes}
+                    raw_a = {n: 0.0 for n in nodes}
+                else:
+                    U, _, Vt = np.linalg.svd(A, full_matrices=False)
+                    h_vec = np.abs(U[:, 0])
+                    a_vec = np.abs(Vt[0, :])
+                    raw_h = {n: float(h_vec[i]) for i, n in enumerate(nodes)}
+                    raw_a = {n: float(a_vec[i]) for i, n in enumerate(nodes)}
+            h_max = max(raw_h.values()) or 1.0
+            a_max = max(raw_a.values()) or 1.0
+            hubs = {n: v / h_max for n, v in raw_h.items()}
+            auths = {n: v / a_max for n, v in raw_a.items()}
+
         for node in comp_nodes:
             centrality_map[node] = round(bc[node], 6)
             closeness_map[node] = round(cc[node], 6)
             degree_centrality_map[node] = round(dc[node], 6)
+            eigenvector_map[node] = round(ev[node], 6)
+            hub_map[node] = round(max(0.0, float(hubs[node])), 6)
+            authority_map[node] = round(max(0.0, float(auths[node])), 6)
             step_depth_map[node] = int(depths[node]) if node in depths else -1
             house_id_map[node] = f"house_{idx:04d}"
             house_size_map[node] = comp_size
@@ -216,6 +275,9 @@ def build_ppm_subgraphs(
                 "betweenness_centrality": centrality_map[node],
                 "closeness_centrality": closeness_map[node],
                 "degree_centrality": degree_centrality_map[node],
+                "eigenvector_centrality": eigenvector_map[node],
+                "hub_score": hub_map[node],
+                "authority_score": authority_map[node],
                 "step_depth": step_depth_map[node],
                 "house_id": house_id_map[node],
                 "house_room_count": house_size_map[node],
@@ -229,6 +291,9 @@ def build_ppm_subgraphs(
                     "betweenness_centrality": 0.0,
                     "closeness_centrality": 0.0,
                     "degree_centrality": 0.0,
+                    "eigenvector_centrality": 0.0,
+                    "hub_score": 0.0,
+                    "authority_score": 0.0,
                     "step_depth": -1,
                     "house_id": None,
                     "house_room_count": 0,
