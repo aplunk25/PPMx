@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { browser } from '$app/environment';
   import { modeCurrent } from '@skeletonlabs/skeleton';
   import { derived } from 'svelte/store';
   import {
@@ -7,6 +8,7 @@
     GeoJSON,
     FillLayer,
     LineLayer,
+    CircleLayer,
     Marker,
     Popup
   } from 'svelte-maplibre';
@@ -14,7 +16,13 @@
   import tailwindColors from 'tailwindcss/colors';
 
   import { urnToTitle, regios } from '$lib/helpers';
-  import type { PPMGeoJSONFeatureCollection, ResultMarker } from '$lib/types';
+  import type {
+    PPMGeoJSONFeatureCollection,
+    ResultMarker,
+    FrontendGraphData,
+    NetworkMetric,
+    RoomArtworkSummary
+  } from '$lib/types';
 
   export let geojson: PPMGeoJSONFeatureCollection;
   export let center: LngLatLike;
@@ -22,10 +30,119 @@
   export let showMarker: boolean = false;
   export let showRegios: boolean = false;
   export let showSegmentation: boolean = false;
+  export let showNetwork: boolean = false;
   export let resultMarkers: ResultMarker[] = [];
+  export let selectedMetric: NetworkMetric = 'eigenvector_centrality';
+  export let minMetricScore: number = 0;
 
   // Trimmed export of pompeii_segmentation/v3/rooms_v3_wgs84.geojson (see export_web.py)
   const segmentationURL = '/data/pompeii_rooms_v3.geojson';
+  const networkGraphURL = '/data/frontend_graph_data.json';
+  const roomArtworksURL = '/data/room_artworks_index.json';
+  let roomArtworksIndex: Record<string, RoomArtworkSummary> = {};
+  let allNodeFeatures: any[] = [];
+  let allEdgeFeatures: any[] = [];
+  let networkLoaded = false;
+  let networkLoading = false;
+
+  const loadNetworkGraph = async () => {
+    if (!browser || networkLoaded || networkLoading) return;
+    networkLoading = true;
+
+    try {
+      const [graphRes, artRes] = await Promise.all([
+        fetch(networkGraphURL),
+        fetch(roomArtworksURL)
+      ]);
+      if (!graphRes.ok) return;
+      const graph: FrontendGraphData = await graphRes.json();
+      if (artRes.ok) {
+        roomArtworksIndex = await artRes.json();
+      }
+
+      const nodeMap = new Map(graph.nodes.map((n) => [n.id, n]));
+
+      allEdgeFeatures = graph.links
+        .map((link) => {
+          const src = nodeMap.get(link.source);
+          const tgt = nodeMap.get(link.target);
+          if (!src?.centroid || !tgt?.centroid) return null;
+
+          return {
+            type: 'Feature',
+            properties: {
+              source_id: link.source,
+              target_id: link.target,
+              edge_type: link.edge_type ?? 'doorway',
+              width_m: link.width_m ?? null
+            },
+            geometry: {
+              type: 'LineString',
+              coordinates: [src.centroid, tgt.centroid]
+            }
+          };
+        })
+        .filter(Boolean);
+
+      allNodeFeatures = graph.nodes
+        .filter((n) => Array.isArray(n.centroid) && n.centroid.length === 2)
+        .map((n) => ({
+          type: 'Feature',
+          properties: {
+            node_id: n.node_id,
+            house_id: n.house_id,
+            house_room_count: n.house_room_count,
+            area_m2: n.area_m2,
+            degree: n.degree,
+            is_entrance: n.is_entrance,
+            step_depth: n.step_depth,
+            betweenness_centrality: n.betweenness_centrality,
+            closeness_centrality: n.closeness_centrality,
+            degree_centrality: n.degree_centrality,
+            eigenvector_centrality: n.eigenvector_centrality ?? 0,
+            hub_score: n.hub_score ?? 0,
+            authority_score: n.authority_score ?? 0
+          },
+          geometry: {
+            type: 'Point',
+            coordinates: n.centroid
+          }
+        }));
+
+      networkLoaded = true;
+    } catch (err) {
+      console.error('Failed to load network graph:', err);
+    } finally {
+      networkLoading = false;
+    }
+  };
+
+  $: if (browser && showNetwork) {
+    loadNetworkGraph();
+  }
+
+  $: networkGeojson = (() => {
+    if (!networkLoaded) return null;
+    const threshold = Number(minMetricScore);
+    const visibleNodes =
+      threshold <= 0
+        ? allNodeFeatures
+        : allNodeFeatures.filter((f) => (f.properties[selectedMetric] ?? 0) >= threshold);
+
+    const visibleIds = new Set(visibleNodes.map((f) => f.properties.node_id));
+    const visibleEdges =
+      threshold <= 0
+        ? allEdgeFeatures
+        : allEdgeFeatures.filter(
+            (f) => visibleIds.has(f.properties.source_id) && visibleIds.has(f.properties.target_id)
+          );
+
+    return {
+      type: 'FeatureCollection' as const,
+      features: [...visibleEdges, ...visibleNodes]
+    };
+  })();
+
   const segmentationColor: ExpressionSpecification = [
     'match',
     ['get', 'node_class'],
@@ -83,6 +200,146 @@
           'line-width': ['interpolate', ['linear'], ['zoom'], 14, 0.3, 18, 1.5]
         }}
       />
+    </GeoJSON>
+  {/if}
+  {#if showNetwork && networkGeojson}
+    <GeoJSON data={networkGeojson}>
+      <LineLayer
+        filter={['==', ['geometry-type'], 'LineString']}
+        paint={{
+          'line-color': [
+            'match',
+            ['get', 'edge_type'],
+            'quarter_link',
+            tailwindColors.purple[400],
+            tailwindColors.cyan[400]
+          ],
+          'line-width': ['interpolate', ['linear'], ['zoom'], 15, 0.8, 19, 2.2],
+          'line-opacity': 0.75
+        }}
+      />
+
+      <CircleLayer
+        hoverCursor="pointer"
+        filter={['==', ['geometry-type'], 'Point']}
+        paint={{
+          'circle-color': [
+            'interpolate',
+            ['linear'],
+            ['coalesce', ['get', selectedMetric], 0],
+            0.0,
+            tailwindColors.blue[500],
+            0.25,
+            tailwindColors.emerald[400],
+            0.5,
+            tailwindColors.amber[400],
+            0.85,
+            tailwindColors.red[500]
+          ],
+          'circle-radius': [
+            'interpolate',
+            ['linear'],
+            ['zoom'],
+            15,
+            ['interpolate', ['linear'], ['coalesce', ['get', selectedMetric], 0], 0, 2, 1, 5.5],
+            19,
+            ['interpolate', ['linear'], ['coalesce', ['get', selectedMetric], 0], 0, 3.5, 1, 11]
+          ],
+          'circle-stroke-width': ['case', ['get', 'is_entrance'], 2, 0.75],
+          'circle-stroke-color': ['case', ['get', 'is_entrance'], '#facc15', '#ffffff']
+        }}
+      >
+        <Popup openOn="click" let:features>
+          {#if features?.[0]?.properties}
+            {@const p = features[0].properties}
+            {@const artInfo = roomArtworksIndex[String(p.node_id)]}
+            <div class="max-w-xs space-y-1 text-xs text-slate-900">
+              <div class="text-sm font-bold text-primary-600">
+                Room #{p.node_id} ({p.house_id})
+              </div>
+              {#if artInfo?.ppm_names?.length}
+                <div class="text-[11px] font-medium text-slate-600">
+                  {artInfo.ppm_names.join(' / ')}
+                </div>
+              {/if}
+              <div class:font-bold={selectedMetric === 'eigenvector_centrality'}>
+                <strong>Eigenvector Centrality:</strong>
+                {Number(p.eigenvector_centrality).toFixed(4)}
+              </div>
+              <div class:font-bold={selectedMetric === 'hub_score'}>
+                <strong>HITS Hub Score:</strong>
+                {Number(p.hub_score).toFixed(4)}
+              </div>
+              <div class:font-bold={selectedMetric === 'authority_score'}>
+                <strong>HITS Authority Score:</strong>
+                {Number(p.authority_score).toFixed(4)}
+              </div>
+              <div class:font-bold={selectedMetric === 'betweenness_centrality'}>
+                <strong>Betweenness Centrality:</strong>
+                {Number(p.betweenness_centrality).toFixed(4)}
+              </div>
+              <hr class="my-1 border-slate-300" />
+              <div>
+                <strong>Closeness:</strong> {Number(p.closeness_centrality).toFixed(4)}
+                · <strong>Degree:</strong> {p.degree} ({Number(p.degree_centrality).toFixed(3)})
+              </div>
+              <div>
+                <strong>Step Depth from Street:</strong>
+                {Number(p.step_depth) >= 0 ? `${p.step_depth} hops` : 'No street entrance'}
+              </div>
+              <div>
+                <strong>House Size:</strong> {p.house_room_count} rooms
+                · <strong>Area:</strong> {Number(p.area_m2).toFixed(1)} m²
+              </div>
+              <div>
+                <strong>Street Entrance:</strong>
+                {p.is_entrance ? 'Yes (Fauces / Shop)' : 'No (Interior)'}
+              </div>
+
+              <hr class="my-1 border-slate-300" />
+              {#if artInfo && artInfo.count > 0}
+                <div class="font-semibold text-primary-700">
+                  Archived PPM Artworks ({artInfo.count})
+                </div>
+                <div class="max-h-44 space-y-1.5 overflow-y-auto pr-1">
+                  {#each artInfo.items as art}
+                    <a
+                      href={art.imageURL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-start gap-2 rounded p-1 hover:bg-slate-100"
+                    >
+                      <img
+                        src={art.imageURL}
+                        alt={art.id}
+                        loading="lazy"
+                        class="h-10 w-10 shrink-0 rounded object-cover"
+                      />
+                      <div class="min-w-0">
+                        <div class="font-semibold text-tertiary-700">
+                          Vol. {art.volume}, p. {art.page}
+                        </div>
+                        <div class="line-clamp-2 text-[11px] text-slate-700">
+                          {art.caption || art.id}
+                        </div>
+                      </div>
+                    </a>
+                  {/each}
+                </div>
+                {#if artInfo.count > artInfo.items.length}
+                  <div class="text-[10px] italic text-slate-500">
+                    Showing {artInfo.items.length} of {artInfo.count} artworks in this room
+                  </div>
+                {/if}
+              {:else}
+                <div class="italic text-slate-500">
+                  No room-level PPM artworks linked to this node.
+                </div>
+              {/if}
+            </div>
+          {/if}
+        </Popup>
+      </CircleLayer>
     </GeoJSON>
   {/if}
 
