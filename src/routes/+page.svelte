@@ -1,7 +1,7 @@
 <script lang="ts">
   import { SlideToggle } from '@skeletonlabs/skeleton';
   import Map from '$lib/components/Map.svelte';
-  import type { PPMGeoJSONFeatureCollection, ResultMarker } from '$lib/types';
+  import type { PPMGeoJSONFeatureCollection, ResultMarker, NetworkMetric } from '$lib/types';
 
   type SearchItem = {
     id: string;
@@ -31,8 +31,18 @@
   let errorMessage = '';
   let showRegios = true;
   let showSegmentation = true;
+  let showNetwork = false;
   let itemsLoading = false;
   let hasSearched = false;
+  let selectedMetric: NetworkMetric = 'eigenvector_centrality';
+  let minMetricScore = 0;
+
+  const metricOptions: { value: NetworkMetric; label: string }[] = [
+    { value: 'eigenvector_centrality', label: 'Eigenvector Centrality (Prestige Core)' },
+    { value: 'hub_score', label: 'HITS Hub Score (Gateways / Distributors)' },
+    { value: 'authority_score', label: 'HITS Authority Score (Focal Destinations)' },
+    { value: 'betweenness_centrality', label: 'Betweenness Centrality (Traffic Bottlenecks)' }
+  ];
 
   const geojson: PPMGeoJSONFeatureCollection = {
     type: 'FeatureCollection',
@@ -236,6 +246,66 @@
         Show Segmented Rooms
       </SlideToggle>
 
+      <SlideToggle
+        name="show-network"
+        bind:checked={showNetwork}
+        active="bg-secondary-500"
+        size="sm"
+      >
+        Show Network Graph
+      </SlideToggle>
+
+      {#if showNetwork}
+        <div class="mt-2 flex flex-wrap items-center gap-3 text-xs">
+          <label class="flex items-center gap-2">
+            <span class="font-semibold">Metric:</span>
+            <select
+              bind:value={selectedMetric}
+              class="select py-1 pl-2 pr-7 text-xs"
+            >
+              {#each metricOptions as opt}
+                <option value={opt.value}>{opt.label}</option>
+              {/each}
+            </select>
+          </label>
+
+          <label class="flex items-center gap-2">
+            <span>Min Score: {minMetricScore.toFixed(2)}</span>
+            <input
+              type="range"
+              min="0"
+              max="0.9"
+              step="0.05"
+              bind:value={minMetricScore}
+            />
+          </label>
+        </div>
+
+        <div class="mt-2 flex flex-wrap items-center gap-4 text-xs opacity-80">
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full bg-blue-500"></span> Low (0.0)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full bg-emerald-400"></span> Med (0.25)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full bg-amber-400"></span> High (0.5)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full bg-red-500"></span> Peak (0.85+)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full border-2 border-yellow-400"></span> Street Entrance
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-0.5 w-3 bg-cyan-400"></span> Doorway
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="inline-block h-0.5 w-3 bg-purple-400"></span> Quarter Link
+          </span>
+        </div>
+      {/if}
+
       <div class="mt-4 min-h-80 flex-1">
         <Map
           {geojson}
@@ -243,7 +313,10 @@
           zoom={14.5}
           {showRegios}
           {showSegmentation}
+          {showNetwork}
           {resultMarkers}
+          {selectedMetric}
+          {minMetricScore}
         />
       </div>
 
