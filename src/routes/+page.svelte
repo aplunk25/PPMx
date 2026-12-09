@@ -57,11 +57,9 @@
       : item.image_id;
   };
 
-  // Only image entities create map markers.
-  // Caption entities refer to the same underlying images.
   $: resultMarkers = Object.values(
     items.reduce<Record<string, ResultMarker>>((markers, item) => {
-      if (item.entity_type !== 'image' || !item.location) return markers;
+      if (!item.location) return markers;
 
       const { name, lat, lon } = item.location;
 
